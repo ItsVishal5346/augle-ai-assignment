@@ -1,0 +1,29 @@
+{
+  "images": 152,
+  "annotations": 301,
+  "images_with_boxes": 152,
+  "empty_images": 0,
+  "coverage": 1.0,
+  "categories": [
+    {
+      "id": 1,
+      "name": "industrial robotic arm",
+      "annotations": 301
+    }
+  ],
+  "width": {
+    "min": 576,
+    "max": 1417,
+    "mean": 1162.2894736842106
+  },
+  "height": {
+    "min": 480,
+    "max": 1600,
+    "mean": 958.8355263157895
+  },
+  "bbox_area": {
+    "min": 12577.038935996592,
+    "max": 1856841.0345594424,
+    "mean": 378993.9566325074
+  }
+}

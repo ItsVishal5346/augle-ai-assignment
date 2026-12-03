@@ -1,0 +1,5973 @@
+{
+  "info": {
+    "description": "Industrial robotic arms, Grounding DINO pseudo-labels",
+    "labeler": {
+      "model": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "prompt": "an industrial robotic arm. a robot arm.",
+      "threshold": 0.26,
+      "text_threshold": 0.2,
+      "nms": 0.5,
+      "review_below": 0.34
+    }
+  },
+  "licenses": [
+    {
+      "id": 1,
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": 2,
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": 3,
+      "name": "CC BY 2.5",
+      "url": "https://creativecommons.org/licenses/by/2.5"
+    },
+    {
+      "id": 4,
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "id": 5,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": 6,
+      "name": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "id": 7,
+      "name": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": 8,
+      "name": "CC BY-SA 3.0",
+      "url": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": 9,
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": 10,
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": 11,
+      "name": "CC0",
+      "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": 12,
+      "name": "Public domain",
+      "url": ""
+    }
+  ],
+  "images": [
+    {
+      "id": 3345405,
+      "file_name": "commons_3345405.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "8d994fc103e1a03ff0bf9642cddc488e326d775bc201997daf5be709218b15e4",
+      "dhash": "9e98acb4b6da7e36",
+      "license": 12,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg",
+      "scene": "factory automation robotics palettizing bread"
+    },
+    {
+      "id": 3998075,
+      "file_name": "commons_3998075.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "ea9d48aa646cf6b328fdeaf4b92e8cc6b2040afa048b378cb07a95aa771e80bb",
+      "dhash": "8cecd0e863d5e59a",
+      "license": 6,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Articulated_robot_DJ.jpg",
+      "scene": "articulated robot dj"
+    },
+    {
+      "id": 4072650,
+      "file_name": "commons_4072650.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "742c68d46c014acbcf1f6df368f14ecb44e186861a0d5afebafd1c6d6aa9ff4c",
+      "dhash": "98bc6663daf858d0",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Bios_robotlab_writing_robot.jpg",
+      "scene": "bios robotlab writing robot"
+    },
+    {
+      "id": 15014275,
+      "file_name": "commons_15014275.jpg",
+      "width": 1280,
+      "height": 1120,
+      "sha256": "fdc289b4e95e0be404045349843ea58ff89cd61f22a6c1ae39887ae1321fb4f7",
+      "dhash": "f0b8080e0aceefcd",
+      "license": 4,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Clinchen_audi.jpg",
+      "scene": "clinchen audi"
+    },
+    {
+      "id": 30434235,
+      "file_name": "commons_30434235.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "cdfa035628b00b2f250b57022d0bcf5c1303f4445d950a57b9ab7192e401934d",
+      "dhash": "04493969ddb7b8bd",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Besuch_bei_Ford_in_K%C3%B6ln.jpg",
+      "scene": "besuch bei ford in köln"
+    },
+    {
+      "id": 31524779,
+      "file_name": "commons_31524779.jpg",
+      "width": 946,
+      "height": 1600,
+      "sha256": "f4f9bde35f081848980695a6e2658195755a6cb6a8dccb79b612a462ba0015ba",
+      "dhash": "8f8ea431a5ae382a",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Dortmund,_DASA,_Schwei%C3%9Frobotter.JPG",
+      "scene": "dortmund, dasa, schweissrobotter"
+    },
+    {
+      "id": 31543626,
+      "file_name": "commons_31543626.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "8048653770c242a6ad0df26dcbea46a2787e82cdce20f3a897f355f05181e945",
+      "dhash": "9686d7f62787d397",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:DASA_-_roboter.jpg",
+      "scene": "dasa - roboter"
+    },
+    {
+      "id": 50714923,
+      "file_name": "commons_50714923.jpg",
+      "width": 1280,
+      "height": 836,
+      "sha256": "d26b5274809fb8d9bb8812493f6716204292f1932e36edbb6a3f086eed84b2e7",
+      "dhash": "e9cdcd8bc84ad8d8",
+      "license": 4,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:De_har_l%C3%A4rt_robotar_att_samarbeta_Robotar.jpg",
+      "scene": "de har lärt robotar att samarbeta robotar"
+    },
+    {
+      "id": 62464451,
+      "file_name": "commons_62464451.jpg",
+      "width": 1280,
+      "height": 852,
+      "sha256": "644c07ee30627e2b48e13b53c8155d81fed08c0568f75b1be30604b80ecd5ff5",
+      "dhash": "6767e7d3ebebc3ef",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Battery_assembly_robot_at_Mercedes-Benz_fair_stand_at_IAA_2017_(01).jpg",
+      "scene": "battery assembly robot at mercedes-benz fair stand at iaa"
+    },
+    {
+      "id": 67570901,
+      "file_name": "commons_67570901.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "12fab5b7798e9f5b90324577e13b885e98b8271e029d8882daccb97e772bf1e7",
+      "dhash": "38383032989f9e93",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:3D_Printshow_2014_London_-_Industrial_robot_3D_printer_v01_(14964343917).jpg",
+      "scene": "3d printshow 2014 london - industrial robot 3d printer v01"
+    },
+    {
+      "id": 71404469,
+      "file_name": "commons_71404469.jpg",
+      "width": 1280,
+      "height": 852,
+      "sha256": "8573bacfde7f9f6d4769d77cc789e4d60af39420fa4a5c432b44b50911dcb2fb",
+      "dhash": "362627c7929785cf",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Afi_Klm_E_M_Robots_(223897365).jpeg",
+      "scene": "afi klm e m robots"
+    },
+    {
+      "id": 79735780,
+      "file_name": "commons_79735780.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "b815507e5b8c17575710e8c1aab78b45c32e30d320b5bae8510e782db7c63da4",
+      "dhash": "c6e6e5c596c4b511",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_038.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 79735781,
+      "file_name": "commons_79735781.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "eec7a32d32ae95a5aa51d24aaea16376f7f0c156ff327fc6902d6446da3a5126",
+      "dhash": "becc4c9c99887ab3",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_037.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 79735788,
+      "file_name": "commons_79735788.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "41bbed589b8520bb99dd621c733d7ee0f9960e024528f63c20734683fdfd224a",
+      "dhash": "c983b571ad6a33d7",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_044.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 79735797,
+      "file_name": "commons_79735797.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "725f8dd1f2df2da610a864bd24c96d4fcdc8b777255ba5bdff75cdc87d2ed238",
+      "dhash": "b336359b33d22025",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_049.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 88158536,
+      "file_name": "commons_88158536.jpg",
+      "width": 1280,
+      "height": 885,
+      "sha256": "ef210ec7279eed6c87cb1289ab52d9fc0caa6a8d0276f8784ab6fca553e8626c",
+      "dhash": "c3e2e9b4b6b4b223",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Automatix_KukaRobot483.agr.jpg",
+      "scene": "automatix kukarobot483.agr"
+    },
+    {
+      "id": 6669712,
+      "file_name": "commons_6669712.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "80f810a23aa6176673a95144c36ecfacb984ffba438fc359ffc3b8cd7d307a5b",
+      "dhash": "f6969d8fce8e6a6a",
+      "license": 3,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robot_ABB_1.jpg",
+      "scene": "robot abb"
+    },
+    {
+      "id": 6669713,
+      "file_name": "commons_6669713.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "5e1c457ab8f1cf618f63b84fbf4ada4033727129f9466bee5d7e912e97609a08",
+      "dhash": "07d1b9b2b23a7a7e",
+      "license": 3,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robot_ABB_2.jpg",
+      "scene": "robot abb"
+    },
+    {
+      "id": 6669714,
+      "file_name": "commons_6669714.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "ac9bb0113d1c5a0c6bc72c53fe8b76f4a7a6830cde2e6fff0046dc7ebe91e25b",
+      "dhash": "76bbbe44727b1a58",
+      "license": 3,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robot_ABB_3.jpg",
+      "scene": "robot abb"
+    },
+    {
+      "id": 6669715,
+      "file_name": "commons_6669715.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "bff14cc3ffb55b937322562a4e1a19f2c0409d7b1154acc8468400154a676c11",
+      "dhash": "61e6d337374d9e9e",
+      "license": 3,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robot_ABB_4.jpg",
+      "scene": "robot abb"
+    },
+    {
+      "id": 13185886,
+      "file_name": "commons_13185886.jpg",
+      "width": 1280,
+      "height": 856,
+      "sha256": "1aae9d4be0481c06fa3799343469e0f741ae9f5e440e00d3ca8eacbe22285750",
+      "dhash": "9b736371d15acdad",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Corepackage_assembly.jpg",
+      "scene": "corepackage assembly"
+    },
+    {
+      "id": 16704882,
+      "file_name": "commons_16704882.jpg",
+      "width": 775,
+      "height": 537,
+      "sha256": "6e00f07cae8ab9ba3404b4e977dd8f07c41612f94f6b78402b4475e6b92202e9",
+      "dhash": "92f67472644d49f1",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Projecte_Barcino.jpg",
+      "scene": "projecte barcino"
+    },
+    {
+      "id": 19069040,
+      "file_name": "commons_19069040.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "f8fc0cb095e0e749db44af9db77f6550d2c23ce1bd5897b69abf88eb58c9b1e6",
+      "dhash": "19b89e707829c894",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Float_Glass_Unloading.jpg",
+      "scene": "float glass unloading"
+    },
+    {
+      "id": 22665746,
+      "file_name": "commons_22665746.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "1814d2d2a94f011c3c8b8c30a08d0413629f34c8135aaf09abc2274747efad54",
+      "dhash": "cfc7d68ebf8d8d8f",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:InMotion_B.V._Robot.JPG",
+      "scene": "inmotion b.v. robot"
+    },
+    {
+      "id": 26037601,
+      "file_name": "commons_26037601.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "6a8c805643910f14e5329e398504fb3ef73e9cb0e19fde8f7f0338f84cc36bb7",
+      "dhash": "da1ef25a9bda913b",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:ABB_Schweissroboter_Technisches_Museum_Wien_Februar_2013_File1.JPG",
+      "scene": "abb schweissroboter technisches museum wien februar 2013 file1"
+    },
+    {
+      "id": 26043409,
+      "file_name": "commons_26043409.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "ad1b65c918f98f2cdce676bb99f5a9b958fcec964b7c1d7f4f6c5e8649558b5d",
+      "dhash": "70b66d612b49494d",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:ABB_Schweissroboter_Technisches_Museum_Wien_Februar_2013_File2.JPG",
+      "scene": "abb schweissroboter technisches museum wien februar 2013 file2"
+    },
+    {
+      "id": 38288799,
+      "file_name": "commons_38288799.jpg",
+      "width": 1123,
+      "height": 1600,
+      "sha256": "ac3076e707be59539750f93638a2a544c841e550e4d115ba9dd61c4586785abc",
+      "dhash": "e9e172594f4286a6",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FlexLean_Production_Line.jpg",
+      "scene": "flexlean production line"
+    },
+    {
+      "id": 51872404,
+      "file_name": "commons_51872404.jpg",
+      "width": 1280,
+      "height": 851,
+      "sha256": "9db21edae16fb288b9bc52b8bea5c3a68a7b745fe01613838203c2c8204f8727",
+      "dhash": "7030602c2c0c58f8",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:ABB_welding_robot.jpg",
+      "scene": "abb welding robot"
+    },
+    {
+      "id": 77091660,
+      "file_name": "commons_77091660.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "c6446c1366ab408c6d17234d8af5a4686a7556427ed738a9610cfe3cae278c0f",
+      "dhash": "2b33e786afbb1303",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:LogiMAT_2019_(18).jpg",
+      "scene": "logimat"
+    },
+    {
+      "id": 82977661,
+      "file_name": "commons_82977661.jpg",
+      "width": 1280,
+      "height": 854,
+      "sha256": "7a460b461ec851a905fb22f99df189e750013d3f8c31c4953abeb613066b6ae4",
+      "dhash": "971c78a98d191a9e",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:AGV_-_Automated_Guided_Vehicle.jpg",
+      "scene": "agv - automated guided vehicle"
+    },
+    {
+      "id": 83806181,
+      "file_name": "commons_83806181.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "73f389f079ae27f22bc6bd5ecab033bd325b4792158640c840f82de77c44ea15",
+      "dhash": "e2eaea7227af279b",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:MIREA_Laboratory_Industry_4.0._Digital_robotic_manufacturing_5.jpg",
+      "scene": "mirea laboratory industry 4.0. digital robotic manufacturing"
+    },
+    {
+      "id": 83806182,
+      "file_name": "commons_83806182.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "806157580ea055c0ea47a64c4559f86d553bdee0bae4130a9236d5b38b8b8ed4",
+      "dhash": "7110d294756161f3",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:MIREA_Laboratory_Industry_4.0._Digital_robotic_manufacturing_6.jpg",
+      "scene": "mirea laboratory industry 4.0. digital robotic manufacturing"
+    },
+    {
+      "id": 83806190,
+      "file_name": "commons_83806190.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "4b27359c40f5bc93baf60dfcbe789959d069acb1f1483fd5989b6ee14c609a18",
+      "dhash": "ae89c8813b727ada",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:MIREA_Laboratory_Industry_4.0._Digital_robotic_manufacturing10.jpg",
+      "scene": "mirea laboratory industry 4.0. digital robotic manufacturing10"
+    },
+    {
+      "id": 83922331,
+      "file_name": "commons_83922331.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "74f62f24bf0148891701ab7154ce2765c95349d37d37ae21e3350ba5d96eb59a",
+      "dhash": "83713657deb35b4c",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Automated_vacuum_impregnation_system.jpg",
+      "scene": "automated vacuum impregnation system"
+    },
+    {
+      "id": 106629658,
+      "file_name": "commons_106629658.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "498c92f4a1a2eb09a0676975dc585f47cd171143758e1392122d9645da86a37b",
+      "dhash": "c0802c7cadecee6d",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:ASEA_and_ABB_industrial_robots.jpg",
+      "scene": "asea and abb industrial robots"
+    },
+    {
+      "id": 107863685,
+      "file_name": "commons_107863685.jpg",
+      "width": 1260,
+      "height": 1600,
+      "sha256": "c35b4ae5d19ef9b30e6beb51e05583cfec27e5a5f22264094dd5ff579466ce81",
+      "dhash": "4d46c337d59db8d4",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robot_delta_FlexPicker_d%27ABB.png",
+      "scene": "robot delta flexpicker d'abb"
+    },
+    {
+      "id": 110344510,
+      "file_name": "commons_110344510.jpg",
+      "width": 775,
+      "height": 621,
+      "sha256": "8f1bcca9807d17cd3fe81efd4c6629a7b3768cbc469be2c51758602862ecdf49",
+      "dhash": "eedce774f43676f2",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Industrial-robots-21.jpg",
+      "scene": "industrial-robots"
+    },
+    {
+      "id": 114686484,
+      "file_name": "commons_114686484.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "9e47d66d0a7c5d0fdf4465dcc3f0d22b231e0b803b90481a899f95e3d8a42f00",
+      "dhash": "3c1c20391a9b999a",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_robot_programoz%C3%A1sa_%C3%A9s_haszn%C3%A1lata_a_PTE_MIK-en.jpg",
+      "scene": "fanuc robot programozása és használata a pte mik-en"
+    },
+    {
+      "id": 132339799,
+      "file_name": "commons_132339799.jpg",
+      "width": 1280,
+      "height": 823,
+      "sha256": "a132cee9b6a84c703ce2d0721b5cb83959a46d54eb0ac9bfafb4f16a90721c0c",
+      "dhash": "dbb3d31ab36778a3",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Reinraum_BBS_Automation_Blaichach.jpg",
+      "scene": "reinraum bbs automation blaichach"
+    },
+    {
+      "id": 23248790,
+      "file_name": "commons_23248790.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "6e0f3db95881b8b511553fa09d9f169ad0a73588614e656c7d80e0cd350489dc",
+      "dhash": "7c566d7d757116da",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_023.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248792,
+      "file_name": "commons_23248792.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "88fa6c85315a13db258efd47857de2ee3ef34108aff7bfb927c9df501f394e55",
+      "dhash": "b36464a6a4a0888c",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_021.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248795,
+      "file_name": "commons_23248795.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "7aad6f0c9abd91a6e7cf437943c7d4e324e61f7bb859a392b9134bedd5e24bdb",
+      "dhash": "b6e6b6b760a920a2",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_038.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248797,
+      "file_name": "commons_23248797.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "96719fd3ee6dbed296dd836887de3f4c3d18ceae85007d0a9ea731142c85c806",
+      "dhash": "b4b4a4aca4aca8a9",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_049.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248798,
+      "file_name": "commons_23248798.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "38daf1490bca80b45375531b2a8280009d0b64e641463426aea52e6ae4c2bc14",
+      "dhash": "c98d20eac9e16132",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_061.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248801,
+      "file_name": "commons_23248801.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "1c1904619e53c8a66edb5fcda982f3d6dfd6e0c357baccd45d44269a9b8b862d",
+      "dhash": "181539e3b3b5b3b3",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_128.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248802,
+      "file_name": "commons_23248802.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "b377fbfbc1a20dc43b89cb5a977de1f9e70d5ae69ed9000d359d9cbc5c5c07d5",
+      "dhash": "c493163e3393a635",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_127.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248803,
+      "file_name": "commons_23248803.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "d88799d872f926fa385a5199083579b3bd5ecfc535a688f26752eb585da67c0f",
+      "dhash": "8e1e3c581b1a91b0",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_093.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248805,
+      "file_name": "commons_23248805.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "42a479dce5bce5e9c2f8af02cf9c732d127561e711a0ff326148ad944b039755",
+      "dhash": "febf9d8c8e6b839a",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_131.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248806,
+      "file_name": "commons_23248806.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "8ea8b60c3b06428a09cb33d230e3c733b6ab02ee8321b6fd1f4d0ef5d17d4ac8",
+      "dhash": "97878d92dad99e96",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_130.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248807,
+      "file_name": "commons_23248807.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "ba0658e66f36d6eeda74714e8e66f4a70ac57a02f69ec62a006c58b8f709d4a1",
+      "dhash": "8b0d556c6d65496a",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_129.jpg",
+      "scene": "fanuc r-2000ib series robot"
+    },
+    {
+      "id": 23248844,
+      "file_name": "commons_23248844.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "bc1ae095f073badb1c3d934f9c98ace56d2479d2c7a2bd96b71373d4e541fe49",
+      "dhash": "cc4ccc34bcb73c38",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_INTELLIGENT_ROBOT_018.jpg",
+      "scene": "fanuc intelligent robot"
+    },
+    {
+      "id": 23248845,
+      "file_name": "commons_23248845.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "2e5f0e9def32dad08a465ac451f3e097754e4cc5b911f273234cc4de3e5b9a8c",
+      "dhash": "b272b69dccc4f424",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_INTELLIGENT_ROBOT_017.jpg",
+      "scene": "fanuc intelligent robot"
+    },
+    {
+      "id": 75576879,
+      "file_name": "commons_75576879.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "e13a965d1cfdc7565a2f608151f8c0de32049c7b8b5e7fc0b8694e23ef8f944a",
+      "dhash": "db90b2c64494f24a",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Delkor_Systems_Robotic_Case_Packer.jpg",
+      "scene": "delkor systems robotic case packer"
+    },
+    {
+      "id": 76891393,
+      "file_name": "commons_76891393.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "006f6d1df791ece2020f586df3eae9a6b6515b03f2b870a8d682fcc55bfc8109",
+      "dhash": "89caf6d9aea6ee94",
+      "license": 6,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Aligning_robots_(69600417).jpg",
+      "scene": "aligning robots"
+    },
+    {
+      "id": 79553342,
+      "file_name": "commons_79553342.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "dcfcfe780ad3f3060cb35df7059b4d5eace6b040d0888dc547517cc896e0ec12",
+      "dhash": "8e9ece66b098dbd2",
+      "license": 4,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_6-axis_welding_robots.jpg",
+      "scene": "fanuc 6-axis welding robots"
+    },
+    {
+      "id": 89155007,
+      "file_name": "commons_89155007.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "e57345b55580fab99b26fb760785837493d3dd0f294e2817c2de1d9dd2e92a48",
+      "dhash": "1313034339190d0d",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Centrum_Programowana_Robot%C3%B3w_Przemys%C5%82owych.jpg",
+      "scene": "centrum programowana robotów przemysłowych"
+    },
+    {
+      "id": 179690068,
+      "file_name": "commons_179690068.jpg",
+      "width": 1280,
+      "height": 914,
+      "sha256": "549e3895bc5b1fc211d3142043d2518798795be9e4dffd77baba303f39d11b52",
+      "dhash": "8903464656464a46",
+      "license": 12,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Fanuc_LR_Mate_200iD_7L_aka_%E2%80%9CRoberta%E2%80%9D_counts_meds_and_fills_prescriptions_Luke_AFB.jpg",
+      "scene": "fanuc lr mate 200id 7l aka “roberta” counts meds and fills prescriptions luke afb"
+    },
+    {
+      "id": 342907,
+      "file_name": "commons_342907.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "45b3122c51dcbb74a9d531d0d3e280e235800cd1b0cceeae5f98923fceda2f4e",
+      "dhash": "6439b8941a3c9898",
+      "license": 8,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Lazer_welding_torch_001.JPG",
+      "scene": "lazer welding torch"
+    },
+    {
+      "id": 7048995,
+      "file_name": "commons_7048995.jpg",
+      "width": 1018,
+      "height": 705,
+      "sha256": "b01b95f0eadbe463075e0d8ccdd3642b7da459b5ba784e60687e1ba8b7bca19c",
+      "dhash": "1890c0c8c8d8f1e1",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:AutomatixSeamtrackerDev.agr.jpg",
+      "scene": "automatixseamtrackerdev.agr"
+    },
+    {
+      "id": 15051415,
+      "file_name": "commons_15051415.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "60a9ac4a5d19c4eb5f65a48b48de0569f96daeca393ab0dc324288815498ea52",
+      "dhash": "f3f8f8f8f8d03079",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:KinshoferGmbH_welding_computer.JPG",
+      "scene": "kinshofergmbh welding computer"
+    },
+    {
+      "id": 22665740,
+      "file_name": "commons_22665740.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "7c4d44e499975a0d2f49ca68caec616be5aeb9e3c6d31ef55d032e6c4da7f3a4",
+      "dhash": "c94a408989c46d42",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Lasrobot_Jaguar.jpg",
+      "scene": "lasrobot jaguar"
+    },
+    {
+      "id": 29499532,
+      "file_name": "commons_29499532.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "259083322c0e590410f28dcf20ceb7158740f3b012c271c39730c40522b585fd",
+      "dhash": "f1f4f0b2f9fafac9",
+      "license": 12,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Hoops_the_Basketball_Robot.JPG",
+      "scene": "hoops the basketball robot"
+    },
+    {
+      "id": 29499597,
+      "file_name": "commons_29499597.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "6540e118c2f983787c8db5debe1fb17e7132712671df69b39998e5bf7d50e607",
+      "dhash": "c9fcf57155971556",
+      "license": 12,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Hoops_Basketball_Robotic_Arm.JPG",
+      "scene": "hoops basketball robotic arm"
+    },
+    {
+      "id": 37966826,
+      "file_name": "commons_37966826.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "11e3c2ae6c5c2aafe04349d54c132212572b191fa14220a7ca47e07bdd54ea49",
+      "dhash": "63d3d38a8c9484fc",
+      "license": 6,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Making_a_Jaguar_car_-_Thinktank_Birmingham_Science_Museum_-_robotic_arms_at_work_(8614810366).jpg",
+      "scene": "making a jaguar car - thinktank birmingham science museum - robotic arms at work"
+    },
+    {
+      "id": 42894901,
+      "file_name": "commons_42894901.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "ab97093be555314ec8d5833d34ed70d08c965d752d0b0449eaeb79f5bc946b93",
+      "dhash": "e0a4939114b581c9",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Friction_Stir_Welding_Grenzebach.JPG",
+      "scene": "friction stir welding grenzebach"
+    },
+    {
+      "id": 55394508,
+      "file_name": "commons_55394508.jpg",
+      "width": 1280,
+      "height": 1059,
+      "sha256": "a937f2cfa08894a98078617c5f28fa7adcfdd6c7ce9d91d029d19b6ebba7b8fa",
+      "dhash": "ea63744cf3e1c5c6",
+      "license": 12,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Preparing_to_Plug_Into_NASA_SLS_Fuel_Tank.jpg",
+      "scene": "preparing to plug into nasa sls fuel tank"
+    },
+    {
+      "id": 77743127,
+      "file_name": "commons_77743127.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "44f6b00a08da5f4620a1d5ee7d91da21ce7705e3d886b7a2310525ba7736bb42",
+      "dhash": "3223a292cee8e65c",
+      "license": 4,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:FANUC_welding_robot_reaching.jpg",
+      "scene": "fanuc welding robot reaching"
+    },
+    {
+      "id": 114189584,
+      "file_name": "commons_114189584.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "c67e0ae8e237fbc13996b2fe9dee765ce8ddefc10a4058109c282bad36814178",
+      "dhash": "96d2625acde49a8e",
+      "license": 4,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Industrial_robots_perched.jpg",
+      "scene": "industrial robots perched"
+    },
+    {
+      "id": 1648392,
+      "file_name": "commons_1648392.jpg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "d48bc1f1ce1404c0033f52397014c4dcb0321c257f236942a02f2b5f5ac6939b",
+      "dhash": "b498b1b393b7b3b2",
+      "license": 8,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robocoaster.jpg",
+      "scene": "robocoaster"
+    },
+    {
+      "id": 8030087,
+      "file_name": "commons_8030087.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "9910d7e95fe98db21e51b2b0b9ad244155587ad25ac53101a1d633942cdc4e05",
+      "dhash": "7472495948000000",
+      "license": 6,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:KUKA_Robocoaster_Robot_Arm.jpg",
+      "scene": "kuka robocoaster robot arm"
+    },
+    {
+      "id": 8963791,
+      "file_name": "commons_8963791.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "5f2e7fbb7f6f4e746c9c0711e75360d7e9742ca2ae738b6bc4f788a0296c549a",
+      "dhash": "606d95ad663a7cce",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Lengerkerobotica.JPG",
+      "scene": "lengerkerobotica"
+    },
+    {
+      "id": 17978420,
+      "file_name": "commons_17978420.jpg",
+      "width": 1280,
+      "height": 640,
+      "sha256": "f5cca08cf15ca8bb99b23aabd43181005201dcb9df6ed9fea0696dc60eb4ba36",
+      "dhash": "706066e2da544b43",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Legoland_Billund_Robocoaster.jpg",
+      "scene": "legoland billund robocoaster"
+    },
+    {
+      "id": 23220143,
+      "file_name": "commons_23220143.jpg",
+      "width": 1280,
+      "height": 851,
+      "sha256": "57c34a8a3811b915fbee9c1e7215bd84ffe232d4210c43e74823cde65323bf2f",
+      "dhash": "961676e6e681c372",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:KUKA_Robocoaster_German_Unity_Day_2012_Munich.jpg",
+      "scene": "kuka robocoaster german unity day 2012 munich"
+    },
+    {
+      "id": 25662191,
+      "file_name": "commons_25662191.jpg",
+      "width": 1280,
+      "height": 835,
+      "sha256": "32cee376f8b835b58935591001ef07b2828e5c36e1aa57ef09770a55a5dbb065",
+      "dhash": "9eba04942474b0f3",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Deutsches_Zentrum_f%C3%BCr_Luft-_und_Raumfahrt_(8115845714).jpg",
+      "scene": "deutsches zentrum für luft- und raumfahrt"
+    },
+    {
+      "id": 32945561,
+      "file_name": "commons_32945561.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "04ce0b684b30429ffd1b14604cc51d94ff05924779324310163880189f8dbe4d",
+      "dhash": "7e7c7d78e8f87169",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Leichtbauroboter_mit_Faserwinkelerkennung-Robot_demonstrator_with_a_fibre_angle_sensor._(14257759683).jpg",
+      "scene": "leichtbauroboter mit faserwinkelerkennung-robot demonstrator with a fibre angle sensor."
+    },
+    {
+      "id": 48468689,
+      "file_name": "commons_48468689.jpg",
+      "width": 1273,
+      "height": 1203,
+      "sha256": "13fe885907466518ac4dee202862bcbbdccc86ee75f56a3e22129b8ea0c442d5",
+      "dhash": "335b0bdb51d98aea",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Mobile_handling_assistant_by_SEW_Eurodrive.JPG",
+      "scene": "mobile handling assistant by sew eurodrive"
+    },
+    {
+      "id": 54558159,
+      "file_name": "commons_54558159.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1d634e6fb9d7f564d0ec911b1921aeaafd659fcc66fee4489afa36af846f79a9",
+      "dhash": "a061711c5840697c",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robotic_hand_Panfilov%27s_28_men_and_scientist.jpg",
+      "scene": "robotic hand panfilov's 28 men and scientist"
+    },
+    {
+      "id": 62040470,
+      "file_name": "commons_62040470.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "541f962a2709d8b19beb7672a7be08f572b532a5ba07462780275afe4c994066",
+      "dhash": "a1a426b69cc89cd6",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:IMA_-_Robot.jpg",
+      "scene": "ima - robot"
+    },
+    {
+      "id": 62464455,
+      "file_name": "commons_62464455.jpg",
+      "width": 1280,
+      "height": 852,
+      "sha256": "0f21c003f018f6050993635a5d13194420cd546b5824acbbf1ad697b810496bf",
+      "dhash": "e8383c36627e7060",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Battery_assembly_robot_at_Mercedes-Benz_fair_stand_at_IAA_2017_(04).jpg",
+      "scene": "battery assembly robot at mercedes-benz fair stand at iaa"
+    },
+    {
+      "id": 71315842,
+      "file_name": "commons_71315842.jpg",
+      "width": 1040,
+      "height": 1600,
+      "sha256": "234b238262dfe36d72504a2f2b59e455707bcf52c8412649aa0f878e8f52902e",
+      "dhash": "b6f6aa52c663a3d7",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Curious_(31372869).jpeg",
+      "scene": "curious"
+    },
+    {
+      "id": 77061825,
+      "file_name": "commons_77061825.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "4fed459791f5bf4fd7b308e9ce40f024310392950b40bbb5320bcd8860e63400",
+      "dhash": "5c627e58d89c2460",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:LogiMAT_2019_(12).jpg",
+      "scene": "logimat"
+    },
+    {
+      "id": 77061826,
+      "file_name": "commons_77061826.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "c4d1710342d45fd96f3bf3b2e906780d85c09abcb84e0ce2bf7d139e5348b124",
+      "dhash": "ccd8a8383a27e5cc",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:LogiMAT_2019_(11).jpg",
+      "scene": "logimat"
+    },
+    {
+      "id": 77061827,
+      "file_name": "commons_77061827.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "c82c3442bf19697f00d2a628b7fd57302d88f5223bb5abf976112926e39b3412",
+      "dhash": "f3e681b133960e29",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:LogiMAT_2019_(10).jpg",
+      "scene": "logimat"
+    },
+    {
+      "id": 88158540,
+      "file_name": "commons_88158540.jpg",
+      "width": 1280,
+      "height": 857,
+      "sha256": "309b950da71aa39e10246beb1bc3e0732166e3d71558e50773e43aa46900aa07",
+      "dhash": "c1e29e2e6a4adb39",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Automatix_Kuka_robot_being_integrated.agr.jpg",
+      "scene": "automatix kuka robot being integrated.agr"
+    },
+    {
+      "id": 79735774,
+      "file_name": "commons_79735774.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "ab4aa653f2b961f2ec77d247f688c5b07a8109d302f33b6e89b34ad00f790dc7",
+      "dhash": "7e36f5991c8cb032",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_032.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 79735776,
+      "file_name": "commons_79735776.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "b4a55735e048a7d4c5229e6b1723c4a954f64545c1ec7936130036c46c2cdb47",
+      "dhash": "612392a4e6c6c436",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_033.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 79735789,
+      "file_name": "commons_79735789.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "a3f73b001c0ff40ab33915a36ae739265ad1d3e78e17e2bfe43b4874fe62f63f",
+      "dhash": "c2c5106ce4c8a4b2",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_045.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 79735793,
+      "file_name": "commons_79735793.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "08a5abc6431101193c2cb0b2fe8d90e6351aa98bb9d001e7344be725e33486ed",
+      "dhash": "f9d8da7270391132",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:20151111_Industriemuseum_Chemnitz_048.jpg",
+      "scene": "20151111 industriemuseum chemnitz"
+    },
+    {
+      "id": 6454641,
+      "file_name": "commons_6454641.jpg",
+      "width": 1259,
+      "height": 1600,
+      "sha256": "edb8f2a96eb3a25bcdbe31175156d1caec543c885b457ac571152e0a228416e7",
+      "dhash": "9193c48e8e9cd000",
+      "license": 12,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Puma_Robotic_Arm_-_GPN-2000-001817.jpg",
+      "scene": "puma robotic arm - gpn"
+    },
+    {
+      "id": 27397677,
+      "file_name": "commons_27397677.jpg",
+      "width": 1280,
+      "height": 1484,
+      "sha256": "92ae0d3f5646db8c7cb83b2e752878e1ab98bb1d0651d97bc0b60c593a7dc159",
+      "dhash": "393c3f3d0b4f0633",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Unimate_500_PUMA_Deutsches_Museum.jpg",
+      "scene": "unimate 500 puma deutsches museum"
+    },
+    {
+      "id": 37410189,
+      "file_name": "commons_37410189.jpg",
+      "width": 1280,
+      "height": 850,
+      "sha256": "58d0277193cdc8d3741ed3aeb1f704ee0a2043a739d34a00498bc03eb0cea68c",
+      "dhash": "f0c88e9c9c9888b0",
+      "license": 12,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Chemical_Genomics_Robot.jpg",
+      "scene": "chemical genomics robot"
+    },
+    {
+      "id": 47705310,
+      "file_name": "commons_47705310.jpg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "e4194ff7502e7aaf6a4d644714850bc4f94eeee3832d62882eb427b016682ccf",
+      "dhash": "291919098cb2a46e",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:UNIMATE_PUMA_200_Robot_Arm_(6202074596).jpg",
+      "scene": "unimate puma 200 robot arm"
+    },
+    {
+      "id": 51640430,
+      "file_name": "commons_51640430.jpg",
+      "width": 1199,
+      "height": 1600,
+      "sha256": "65da9b0f6ee7d1ecca82f2aeb2996d31b8ea7b8a8f92c0a48e6294649a61416d",
+      "dhash": "3ebeb6b268cccbcb",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Victor_Scheinman_at_MIT_Museum.agr.jpg",
+      "scene": "victor scheinman at mit museum.agr"
+    },
+    {
+      "id": 52087897,
+      "file_name": "commons_52087897.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "84e63f4d0a20f266312506b3ef6bd8582c0d6c5969fb712b6c5fc663b922ee8b",
+      "dhash": "5283d9ca440c4101",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Scheinman_MIT_Arm.agr.jpg",
+      "scene": "scheinman mit arm.agr"
+    },
+    {
+      "id": 52097749,
+      "file_name": "commons_52097749.jpg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "d111c3a8d74ac0942d12ad4a44a711497c3b6e492711ffc7eeb6bbc479315787",
+      "dhash": "09c7c58c9b58d8d2",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:UNIMATE_PUMA_200_Robot_Arm_(6202074072).jpg",
+      "scene": "unimate puma 200 robot arm"
+    },
+    {
+      "id": 83806184,
+      "file_name": "commons_83806184.jpg",
+      "width": 1280,
+      "height": 853,
+      "sha256": "6e98c0c752fa1354b97cc2248d95d5081b29aaf96c8b351f00986a6367e0f28c",
+      "dhash": "74763c6c5c1cece4",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:MIREA_Laboratory_Industry_4.0._Digital_robotic_manufacturing_8.jpg",
+      "scene": "mirea laboratory industry 4.0. digital robotic manufacturing"
+    },
+    {
+      "id": 40337347,
+      "file_name": "commons_40337347.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "9c4ff15b972aba4047bc59a87d2bd763d6bd14536fc400200e051c799dec0603",
+      "dhash": "73743499dbceccd8",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Comau_robotics.jpg",
+      "scene": "comau robotics"
+    },
+    {
+      "id": 53417504,
+      "file_name": "commons_53417504.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "d524a8840dbc97b93ceab7a227168f0a7e889fe22c7afaba417439e63b9f7dbb",
+      "dhash": "ddeb9b9d4b894c6c",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Blindniet_Roboteranlage_4327.jpg",
+      "scene": "blindniet roboteranlage"
+    },
+    {
+      "id": 66470192,
+      "file_name": "commons_66470192.jpg",
+      "width": 1280,
+      "height": 851,
+      "sha256": "f371ae477e83197a4fa41eb568218e8af5ac11decd9dc7a8adc2d6cce9cd2f55",
+      "dhash": "8c26368dcd3162c8",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Burgemeester_Van_Thijn_opent_computerexpositite_EXHIBIT_voor_jongeren_burgemees,_Bestanddeelnr_933-2886.jpg",
+      "scene": "burgemeester van thijn opent computerexpositite exhibit voor jongeren burgemees, bestanddeelnr"
+    },
+    {
+      "id": 126565953,
+      "file_name": "commons_126565953.jpg",
+      "width": 1200,
+      "height": 600,
+      "sha256": "ed425dddd98a32bfb07a7903a96f946d3959a5165e21d6eb5fa13ca32f4cbd98",
+      "dhash": "595a722361717178",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark1_photo3.jpg",
+      "scene": "biolityroboticsprototypemark1 photo3"
+    },
+    {
+      "id": 126565954,
+      "file_name": "commons_126565954.jpg",
+      "width": 1200,
+      "height": 600,
+      "sha256": "355ee350be2479d0de96e4186a3c4c9730f83fe58b8f4bbb432dc363331de0f5",
+      "dhash": "b3a6243ababa7371",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark2_photo1.jpg",
+      "scene": "biolityroboticsprototypemark2 photo1"
+    },
+    {
+      "id": 128019443,
+      "file_name": "commons_128019443.jpg",
+      "width": 1067,
+      "height": 1600,
+      "sha256": "fecb3f11e4d83898fca101661afda75f81265b4c0b1dc8964c1553c867b5b2e3",
+      "dhash": "602e2321ecb35b9c",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:End%C3%BCstriyel_Robot.jpg",
+      "scene": "endüstriyel robot"
+    },
+    {
+      "id": 151408207,
+      "file_name": "commons_151408207.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "177e115d1df4991c63be0d175e2a7203a19b3688cce16073383ab5d808735cca",
+      "dhash": "9b975232c96415ba",
+      "license": 11,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:2024-07-26_Rechenwerk,_Halle_(Saale),_07.jpg",
+      "scene": "2024-07-26 rechenwerk, halle (saale),"
+    },
+    {
+      "id": 169335657,
+      "file_name": "commons_169335657.jpg",
+      "width": 1280,
+      "height": 890,
+      "sha256": "22e22c1b78c3fa29d771a44bd2466ec815bd90094eca8f41602f8e47ccc328c0",
+      "dhash": "7ee6684c42f88f65",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Bras_robotis%C3%A9s.jpg",
+      "scene": "bras robotisés"
+    },
+    {
+      "id": 4259061,
+      "file_name": "commons_4259061.jpg",
+      "width": 1024,
+      "height": 685,
+      "sha256": "3ebed600735f30928351f2f84629b9f4b8f1eb8362bc27d06e6f1fa8e7c9b920",
+      "dhash": "71e9cd4ebcfcf4a0",
+      "license": 6,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Industrial_Robot_DJ.jpg",
+      "scene": "industrial robot dj"
+    },
+    {
+      "id": 4259290,
+      "file_name": "commons_4259290.jpg",
+      "width": 1024,
+      "height": 681,
+      "sha256": "ec51188d1883beaef78f1165b09fe997c70031728259af282565f83ad88dcf37",
+      "dhash": "70303268e074347c",
+      "license": 6,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Industrial_Robot_Painter.jpg",
+      "scene": "industrial robot painter"
+    },
+    {
+      "id": 22044392,
+      "file_name": "commons_22044392.jpg",
+      "width": 1067,
+      "height": 1600,
+      "sha256": "156e305531d7340332a8ac07eca680bf21dfbd778c516eb08cc9fe3ab3d49af4",
+      "dhash": "83e1f3f2f44464e1",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:ILA_Berlin_2012_PD_270.JPG",
+      "scene": "ila berlin 2012 pd"
+    },
+    {
+      "id": 27877578,
+      "file_name": "commons_27877578.jpg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "c607b8115b6616de7dd42e850d5802c322132390db44bc5bdce5b07a2bf08c48",
+      "dhash": "90d0f179dbf9d9cd",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:KUKA_Industialroboter_IR_161.jpg",
+      "scene": "kuka industialroboter ir"
+    },
+    {
+      "id": 41340342,
+      "file_name": "commons_41340342.jpg",
+      "width": 1280,
+      "height": 1447,
+      "sha256": "b575d5c7a62931ca3a6f80fb46f809ac335801fa38e4ad080de309df80dfafb1",
+      "dhash": "795ce66664700464",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Innorobo_2015_-_Kuka_Robotics.JPG",
+      "scene": "innorobo 2015 - kuka robotics"
+    },
+    {
+      "id": 46622036,
+      "file_name": "commons_46622036.jpg",
+      "width": 1280,
+      "height": 815,
+      "sha256": "00c1b49018c9ff51624e5dacd7bfd7f7d3f3e1c9139d1e1915e6594777c01941",
+      "dhash": "c0e6f4dc2968c6e3",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Industriemuseum_Chemnitz_-_moderne_Karosserieschwei%C3%9Fanlage_mit_Industrierobotern.jpg",
+      "scene": "industriemuseum chemnitz - moderne karosserieschweissanlage mit industrierobotern"
+    },
+    {
+      "id": 79367925,
+      "file_name": "commons_79367925.jpg",
+      "width": 1067,
+      "height": 1600,
+      "sha256": "447b8c0aac11e4419011e18c3fb907114b61acab90ea582fceab06ed0d6f8ced",
+      "dhash": "f7cfcfdc11490923",
+      "license": 5,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:KUKA_02.jpg",
+      "scene": "kuka"
+    },
+    {
+      "id": 84893423,
+      "file_name": "commons_84893423.jpg",
+      "width": 1280,
+      "height": 764,
+      "sha256": "f92df864c02f6562d52d299538baa7ab816f9967dec2c5814258393b126f670c",
+      "dhash": "b8cef2adcfa4bbe3",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:IzhAuto-2019-28.jpg",
+      "scene": "izhauto"
+    },
+    {
+      "id": 25443292,
+      "file_name": "commons_25443292.jpg",
+      "width": 1417,
+      "height": 976,
+      "sha256": "eaeed076baaa0e90faf442e81cb73c4aaa382a0c0ff4f44b1d6d0b2a10f467e7",
+      "dhash": "f3f33332646769e9",
+      "license": 9,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Robots_empaquetado_automatico.jpg",
+      "scene": "robots empaquetado automatico"
+    },
+    {
+      "id": 32378109,
+      "file_name": "commons_32378109.jpg",
+      "width": 1024,
+      "height": 682,
+      "sha256": "a32560b7ed97bcad82a76978e6fd0deb6c97d8e78122f3185728d19c65154763",
+      "dhash": "dfbdfcf4d4dcecec",
+      "license": 1,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:The_All-New_Range_Rover_-_Manufacturing_Shots_(7948063138).jpg",
+      "scene": "the all-new range rover - manufacturing shots"
+    },
+    {
+      "id": 49825699,
+      "file_name": "commons_49825699.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "75cba93992dcd158f60c717f86a8edd93abdac7cba1b010fcd4d7250a1eb96c0",
+      "dhash": "ced7a76626ac98f3",
+      "license": 10,
+      "coco_url": "https://commons.wikimedia.org/wiki/File:Verpackungsroboter.png",
+      "scene": "verpackungsroboter"
+    },
+    {
+      "id": 1005126137767,
+      "file_name": "flickr_1005126137767.jpg",
+      "width": 1024,
+      "height": 1005,
+      "sha256": "92e99bcf55e3e7b21648d5d44b5a424d4e657d7ea204879e601328855a0236b0",
+      "dhash": "92969646863d1b9b",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/44124348109@N01/5126137767",
+      "scene": "Flickr contributor https://www.flickr.com/photos/44124348109@N01"
+    },
+    {
+      "id": 1015982943085,
+      "file_name": "flickr_1015982943085.jpg",
+      "width": 814,
+      "height": 1024,
+      "sha256": "ab081e0af1e32ccf810e4f64d62a1a9bdde51e79225a0fc26339b6b5fd442008",
+      "dhash": "71d9dcf0c1c9f1fa",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/129143611@N03/15982943085",
+      "scene": "Flickr contributor https://www.flickr.com/photos/129143611@N03"
+    },
+    {
+      "id": 1015957174076,
+      "file_name": "flickr_1015957174076.jpg",
+      "width": 888,
+      "height": 1024,
+      "sha256": "49d7a3da5c005e8f9a33cf8c59ed1c6ac34c28b121d405dd998b70234f725d87",
+      "dhash": "71e0d4f0e3c9f9e2",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/129143611@N03/15957174076",
+      "scene": "Flickr contributor https://www.flickr.com/photos/129143611@N03"
+    },
+    {
+      "id": 1008379612215,
+      "file_name": "flickr_1008379612215.jpg",
+      "width": 1024,
+      "height": 682,
+      "sha256": "904c80a13a475a25468b8ee03a76272ef6a27de428cf8b8c8d2859bb03004da8",
+      "dhash": "e6e6b4a6a2b379f8",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/35278629@N08/8379612215",
+      "scene": "Flickr contributor https://www.flickr.com/photos/35278629@N08"
+    },
+    {
+      "id": 1005445755268,
+      "file_name": "flickr_1005445755268.jpg",
+      "width": 576,
+      "height": 1024,
+      "sha256": "8f9cdccddadb99e278deed91d13a9355c23d39f7b53bfc940b00eeeb55694402",
+      "dhash": "43530b0b47271918",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/48114416@N05/5445755268",
+      "scene": "Flickr contributor https://www.flickr.com/photos/48114416@N05"
+    },
+    {
+      "id": 1016422885845,
+      "file_name": "flickr_1016422885845.jpg",
+      "width": 1024,
+      "height": 576,
+      "sha256": "844b10e18c2e448e41ca585a2d9c3a59d24455966d56227c5f2a49d9fe4b1384",
+      "dhash": "e6afab9b8ba5a5e5",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/22902505@N05/16422885845",
+      "scene": "Flickr contributor https://www.flickr.com/photos/22902505@N05"
+    },
+    {
+      "id": 1008000143255,
+      "file_name": "flickr_1008000143255.jpg",
+      "width": 1024,
+      "height": 744,
+      "sha256": "de73b92c18a73dc39f531a5b6860bfa3f07bc0da4be4d5ceeed6e34251226cbf",
+      "dhash": "8a8c8cadab242d0c",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/44124348109@N01/8000143255",
+      "scene": "Flickr contributor https://www.flickr.com/photos/44124348109@N01"
+    },
+    {
+      "id": 1008681665751,
+      "file_name": "flickr_1008681665751.jpg",
+      "width": 984,
+      "height": 1024,
+      "sha256": "b73cdb152e9b81f82734be289089e7c2a148562bcb4877085fa8fa9f6b76ec1c",
+      "dhash": "474f726e4f237bdd",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/44124348109@N01/8681665751",
+      "scene": "Flickr contributor https://www.flickr.com/photos/44124348109@N01"
+    },
+    {
+      "id": 1001464611367,
+      "file_name": "flickr_1001464611367.jpg",
+      "width": 768,
+      "height": 1024,
+      "sha256": "b1c6d35fa11c6862197fc5bd257c98eb6f4431088015d6c98d55afcd19b2b276",
+      "dhash": "1dc7f23c766cf553",
+      "license": 7,
+      "coco_url": "https://www.flickr.com/photos/54125254@N00/1464611367",
+      "scene": "Flickr contributor https://www.flickr.com/photos/54125254@N00"
+    },
+    {
+      "id": 1014964195639,
+      "file_name": "flickr_1014964195639.jpg",
+      "width": 1024,
+      "height": 768,
+      "sha256": "66ce96791a96561900c40044b07a0a3643bef752c3c90f8e517b9832eb426e84",
+      "dhash": "6263735b6b6b9c96",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/33907867@N02/14964195639",
+      "scene": "Flickr contributor https://www.flickr.com/photos/33907867@N02"
+    },
+    {
+      "id": 1003958267636,
+      "file_name": "flickr_1003958267636.jpg",
+      "width": 1024,
+      "height": 576,
+      "sha256": "b74dce986f0c9d868e9acd4478c57cdbdd7a26463658524d32b67da2b9d13d72",
+      "dhash": "795ace4ec8ccc4c6",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/33503255@N00/3958267636",
+      "scene": "Flickr contributor https://www.flickr.com/photos/33503255@N00"
+    },
+    {
+      "id": 1014964341238,
+      "file_name": "flickr_1014964341238.jpg",
+      "width": 1024,
+      "height": 768,
+      "sha256": "665f1caf045b383a80bdc987206bbc3bef52e83c8993dadd03ddfc279215e74b",
+      "dhash": "7c767694b8397233",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/33907867@N02/14964341238",
+      "scene": "Flickr contributor https://www.flickr.com/photos/33907867@N02"
+    },
+    {
+      "id": 1005604962354,
+      "file_name": "flickr_1005604962354.jpg",
+      "width": 1024,
+      "height": 683,
+      "sha256": "bbacc53ef3276d5a2acdf1fb670167b7bcde480ca4278b0ee4d8410b4432bc67",
+      "dhash": "bc99a3a2b8b1b7b6",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/21939501@N03/5604962354",
+      "scene": "Flickr contributor https://www.flickr.com/photos/21939501@N03"
+    },
+    {
+      "id": 1011073010005,
+      "file_name": "flickr_1011073010005.jpg",
+      "width": 1024,
+      "height": 674,
+      "sha256": "96ae782c68fee912e70402d95c7c8bf9ddceb1d67c3b5cd7ec5df0700b65c3dd",
+      "dhash": "ded4dd76f7d6b6f2",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/11073010005",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1010730713916,
+      "file_name": "flickr_1010730713916.jpg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "3bf1f649e1f925fa1f3401c143d46a63781e3f01727ade9c4bed254a4a8630f7",
+      "dhash": "9f975b4e86676666",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/10730713916",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1011073172333,
+      "file_name": "flickr_1011073172333.jpg",
+      "width": 627,
+      "height": 1024,
+      "sha256": "a84fa05f3848d3e10a8a4644d42a6c52e7a6e8f567546f9d357b1f04daeaee79",
+      "dhash": "cb9bb766e6969e9e",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/11073172333",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1045861549854,
+      "file_name": "flickr_1045861549854.jpg",
+      "width": 1024,
+      "height": 768,
+      "sha256": "ff767deba181f6aee95f1ea4c3e56cb9a85dde370a0f48d595fe496835ab6983",
+      "dhash": "b0b1aa20b0b9293d",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/51035756584@N01/45861549854",
+      "scene": "Flickr contributor https://www.flickr.com/photos/51035756584@N01"
+    },
+    {
+      "id": 1048906149771,
+      "file_name": "flickr_1048906149771.jpg",
+      "width": 1024,
+      "height": 683,
+      "sha256": "1d194ed3a8996251e77a68b52277334f4c9c8410a6d21ba81add1af77a3f0484",
+      "dhash": "1d9e5c14bfb37169",
+      "license": 7,
+      "coco_url": "https://www.flickr.com/photos/33247428@N08/48906149771",
+      "scene": "Flickr contributor https://www.flickr.com/photos/33247428@N08"
+    },
+    {
+      "id": 1048906149556,
+      "file_name": "flickr_1048906149556.jpg",
+      "width": 1024,
+      "height": 683,
+      "sha256": "3086f505aafe08f5de222af0149353deeb322ee99a01f68937dd1aec9152bcdc",
+      "dhash": "ecd1d3d5b59191d3",
+      "license": 7,
+      "coco_url": "https://www.flickr.com/photos/33247428@N08/48906149556",
+      "scene": "Flickr contributor https://www.flickr.com/photos/33247428@N08"
+    },
+    {
+      "id": 1048905628018,
+      "file_name": "flickr_1048905628018.jpg",
+      "width": 1024,
+      "height": 683,
+      "sha256": "d73f5768acb7feb4c9bc6336ffffa55de96a8e88d6ef7e23d96de3658fe32cf0",
+      "dhash": "6c6c6163e5e1f1c7",
+      "license": 7,
+      "coco_url": "https://www.flickr.com/photos/33247428@N08/48905628018",
+      "scene": "Flickr contributor https://www.flickr.com/photos/33247428@N08"
+    },
+    {
+      "id": 1001041345236,
+      "file_name": "flickr_1001041345236.jpg",
+      "width": 1024,
+      "height": 768,
+      "sha256": "3b128c1664efcefc189daba8cbb97f0fb2c6508181188f1ca8a94a27943c073f",
+      "dhash": "6e7c7c38b4dcc8d8",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/88133570@N00/1041345236",
+      "scene": "Flickr contributor https://www.flickr.com/photos/88133570@N00"
+    },
+    {
+      "id": 1018987449058,
+      "file_name": "flickr_1018987449058.jpg",
+      "width": 683,
+      "height": 1024,
+      "sha256": "4bfb4bf01c1d9fcefb503d67b828b957f4520636a18d772db5acb881194ea600",
+      "dhash": "a1a0920744e49090",
+      "license": 7,
+      "coco_url": "https://www.flickr.com/photos/54183220@N06/18987449058",
+      "scene": "Flickr contributor https://www.flickr.com/photos/54183220@N06"
+    },
+    {
+      "id": 1018987432478,
+      "file_name": "flickr_1018987432478.jpg",
+      "width": 1024,
+      "height": 683,
+      "sha256": "1083d7169c62c7339ee20d9dcaffd03e30c78bc7e50e38ed514a740b97bf3eb8",
+      "dhash": "9119696d6fad3733",
+      "license": 7,
+      "coco_url": "https://www.flickr.com/photos/54183220@N06/18987432478",
+      "scene": "Flickr contributor https://www.flickr.com/photos/54183220@N06"
+    },
+    {
+      "id": 1013023077404,
+      "file_name": "flickr_1013023077404.jpg",
+      "width": 1024,
+      "height": 818,
+      "sha256": "2484e55592f0c0f11e6f5f2924ac255484748846d216a91e08250e99837c7760",
+      "dhash": "01105353b4b09414",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/44124348109@N01/13023077404",
+      "scene": "Flickr contributor https://www.flickr.com/photos/44124348109@N01"
+    },
+    {
+      "id": 1009690512030,
+      "file_name": "flickr_1009690512030.jpg",
+      "width": 1024,
+      "height": 924,
+      "sha256": "eb3985919c5a39d4321022e40c4a19e90572d1dd0ab7756a1456ed9ea6e314cf",
+      "dhash": "63c3919291076363",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/44124348109@N01/9690512030",
+      "scene": "Flickr contributor https://www.flickr.com/photos/44124348109@N01"
+    },
+    {
+      "id": 1023245445495,
+      "file_name": "flickr_1023245445495.jpg",
+      "width": 1024,
+      "height": 682,
+      "sha256": "cce41052c479459e2adc74411793590d330896dda8cc7aa3f649186472ae5dd6",
+      "dhash": "9b1e5e9e9e1e969e",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/23245445495",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1021606741721,
+      "file_name": "flickr_1021606741721.jpg",
+      "width": 1023,
+      "height": 681,
+      "sha256": "5a6b644bad6142e2f63e3b6c8e180357968b1e9f53d403490623b583a65b1502",
+      "dhash": "19993d393f3e3034",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/126452848@N08/21606741721",
+      "scene": "Flickr contributor https://www.flickr.com/photos/126452848@N08"
+    },
+    {
+      "id": 1004488277991,
+      "file_name": "flickr_1004488277991.jpg",
+      "width": 683,
+      "height": 1024,
+      "sha256": "8d796c13a5abe436d75ebe12204859f8a07a059dfeb2b3430175c20ad9684c36",
+      "dhash": "8f0e827c369ce8f8",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/24468935@N03/4488277991",
+      "scene": "Flickr contributor https://www.flickr.com/photos/24468935@N03"
+    },
+    {
+      "id": 1021606564231,
+      "file_name": "flickr_1021606564231.jpg",
+      "width": 1023,
+      "height": 681,
+      "sha256": "ee290b7c689f2f76eae3fa5e74d825cb4d7f1a5b7c3b8c19b7c40a62ece7a365",
+      "dhash": "f1c7a6e89a9a9a8b",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/126452848@N08/21606564231",
+      "scene": "Flickr contributor https://www.flickr.com/photos/126452848@N08"
+    },
+    {
+      "id": 1006202104644,
+      "file_name": "flickr_1006202104644.jpg",
+      "width": 737,
+      "height": 1024,
+      "sha256": "b614b7e87731ded099a98124d0251917513ca3abb766199df8957e55c527f183",
+      "dhash": "94f461a1f1f30740",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/67955846@N03/6202104644",
+      "scene": "Flickr contributor https://www.flickr.com/photos/67955846@N03"
+    },
+    {
+      "id": 1002241318071,
+      "file_name": "flickr_1002241318071.jpg",
+      "width": 1024,
+      "height": 768,
+      "sha256": "0e2f607d8172c144057d92c221db340e806a14491b093589b73045ff83bbd8d6",
+      "dhash": "98d8d9b9797d7e67",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/55497864@N00/2241318071",
+      "scene": "Flickr contributor https://www.flickr.com/photos/55497864@N00"
+    },
+    {
+      "id": 1010998914353,
+      "file_name": "flickr_1010998914353.jpg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "58558e9b269e0db7c70f53bdfc27120c0215f6fa700ee75ef6966d862be8f6cc",
+      "dhash": "6f243cca4b66eb8b",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/10998914353",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1014926339801,
+      "file_name": "flickr_1014926339801.jpg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "a4ed53fa6e9d57eb351827f93b3ff4fd0b373c9b2a407edd014a688e554e07c3",
+      "dhash": "9da406cde5f5b7a1",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/14926339801",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1014742758940,
+      "file_name": "flickr_1014742758940.jpg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "96a457f33712459a2bcb7375d8863d577804ccd7c53bcf3832c1cf1d31752ec7",
+      "dhash": "e0f5d74c5c7c74f4",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/14742758940",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1008054861837,
+      "file_name": "flickr_1008054861837.jpg",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "d78ebd4136eaceafea8528ce9e8aa9a5a5ddd96a5bfb49cefa22c49f515889e5",
+      "dhash": "e8ec0a88a5c32664",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/50785054@N03/8054861837",
+      "scene": "Flickr contributor https://www.flickr.com/photos/50785054@N03"
+    },
+    {
+      "id": 1007408451314,
+      "file_name": "flickr_1007408451314.jpg",
+      "width": 1024,
+      "height": 910,
+      "sha256": "d6ff38b2f87660a37d1ff909665371a3488dd48a69befb8ebc9f6521edd1cc15",
+      "dhash": "2bf54922703756c9",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/44124348109@N01/7408451314",
+      "scene": "Flickr contributor https://www.flickr.com/photos/44124348109@N01"
+    },
+    {
+      "id": 1006219463656,
+      "file_name": "flickr_1006219463656.jpg",
+      "width": 1024,
+      "height": 716,
+      "sha256": "942ea62a8eb8174525f5a3f5f6f0e12346525e18fa21fc262a9b7b31004f540f",
+      "dhash": "bc3c2e26a06a6276",
+      "license": 2,
+      "coco_url": "https://www.flickr.com/photos/44124348109@N01/6219463656",
+      "scene": "Flickr contributor https://www.flickr.com/photos/44124348109@N01"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 3345405,
+      "category_id": 1,
+      "bbox": [
+        560.1843872070312,
+        248.4652862548828,
+        596.5223999023438,
+        701.3827972412109
+      ],
+      "area": 418390.5494605461,
+      "iscrowd": 0,
+      "score": 0.41194939613342285
+    },
+    {
+      "id": 2,
+      "image_id": 3345405,
+      "category_id": 1,
+      "bbox": [
+        138.91282653808594,
+        67.14823913574219,
+        409.9768829345703,
+        419.8776397705078
+      ],
+      "area": 172140.12596703717,
+      "iscrowd": 0,
+      "score": 0.2724667489528656
+    },
+    {
+      "id": 3,
+      "image_id": 3998075,
+      "category_id": 1,
+      "bbox": [
+        466.7618408203125,
+        227.01373291015625,
+        708.58642578125,
+        671.5789794921875
+      ],
+      "area": 475871.74870818853,
+      "iscrowd": 0,
+      "score": 0.4466288387775421
+    },
+    {
+      "id": 4,
+      "image_id": 3998075,
+      "category_id": 1,
+      "bbox": [
+        482.6767272949219,
+        325.3192138671875,
+        470.5137023925781,
+        442.828125
+      ],
+      "area": 208356.70061731339,
+      "iscrowd": 0,
+      "score": 0.3765656352043152
+    },
+    {
+      "id": 5,
+      "image_id": 4072650,
+      "category_id": 1,
+      "bbox": [
+        246.75137329101562,
+        3.4679031372070312,
+        1026.6945495605469,
+        649.6867599487305
+      ],
+      "area": 667029.855361013,
+      "iscrowd": 0,
+      "score": 0.4589782655239105
+    },
+    {
+      "id": 6,
+      "image_id": 15014275,
+      "category_id": 1,
+      "bbox": [
+        6.762733459472656,
+        8.933014869689941,
+        1241.0646591186523,
+        1103.2460622787476
+      ],
+      "area": 1369199.6982059693,
+      "iscrowd": 0,
+      "score": 0.4256978929042816
+    },
+    {
+      "id": 7,
+      "image_id": 15014275,
+      "category_id": 1,
+      "bbox": [
+        395.89544677734375,
+        300.63916015625,
+        667.8507690429688,
+        660.7542724609375
+      ],
+      "area": 441285.2490114644,
+      "iscrowd": 0,
+      "score": 0.42492061853408813
+    },
+    {
+      "id": 8,
+      "image_id": 30434235,
+      "category_id": 1,
+      "bbox": [
+        526.8070068359375,
+        191.8273468017578,
+        367.7325439453125,
+        321.45542907714844
+      ],
+      "area": 118209.62269957177,
+      "iscrowd": 0,
+      "score": 0.35385313630104065
+    },
+    {
+      "id": 9,
+      "image_id": 30434235,
+      "category_id": 1,
+      "bbox": [
+        968.4779052734375,
+        2.0190811157226562,
+        307.1153564453125,
+        597.5176620483398
+      ],
+      "area": 183506.84976234566,
+      "iscrowd": 0,
+      "score": 0.3535146415233612
+    },
+    {
+      "id": 10,
+      "image_id": 30434235,
+      "category_id": 1,
+      "bbox": [
+        288.7801513671875,
+        57.28666305541992,
+        605.3843383789062,
+        460.7718086242676
+      ],
+      "area": 278944.03650765424,
+      "iscrowd": 0,
+      "score": 0.2715456783771515
+    },
+    {
+      "id": 11,
+      "image_id": 31524779,
+      "category_id": 1,
+      "bbox": [
+        255.60789489746094,
+        153.4476776123047,
+        682.1852569580078,
+        1418.1231231689453
+      ],
+      "area": 967422.6871770995,
+      "iscrowd": 0,
+      "score": 0.36992207169532776
+    },
+    {
+      "id": 12,
+      "image_id": 31543626,
+      "category_id": 1,
+      "bbox": [
+        171.54908752441406,
+        131.7579803466797,
+        887.6147308349609,
+        1430.4527130126953
+      ],
+      "area": 1269690.8998329032,
+      "iscrowd": 0,
+      "score": 0.6306895017623901
+    },
+    {
+      "id": 13,
+      "image_id": 31543626,
+      "category_id": 1,
+      "bbox": [
+        396.45947265625,
+        276.991943359375,
+        552.234375,
+        471.92498779296875
+      ],
+      "area": 260613.20068073273,
+      "iscrowd": 0,
+      "score": 0.267065167427063
+    },
+    {
+      "id": 14,
+      "image_id": 31543626,
+      "category_id": 1,
+      "bbox": [
+        403.96063232421875,
+        285.45831298828125,
+        585.2778930664062,
+        970.7575073242188
+      ],
+      "area": 568162.9085651152,
+      "iscrowd": 0,
+      "score": 0.260024756193161
+    },
+    {
+      "id": 15,
+      "image_id": 50714923,
+      "category_id": 1,
+      "bbox": [
+        557.0865478515625,
+        51.33911895751953,
+        640.1832275390625,
+        697.0100631713867
+      ],
+      "area": 446214.1518682642,
+      "iscrowd": 0,
+      "score": 0.36906200647354126
+    },
+    {
+      "id": 16,
+      "image_id": 50714923,
+      "category_id": 1,
+      "bbox": [
+        842.3656005859375,
+        215.27383422851562,
+        351.2572021484375,
+        530.9367980957031
+      ],
+      "area": 186495.37421674654,
+      "iscrowd": 0,
+      "score": 0.32527226209640503
+    },
+    {
+      "id": 17,
+      "image_id": 62464451,
+      "category_id": 1,
+      "bbox": [
+        175.42823791503906,
+        100.96003723144531,
+        917.8508148193359,
+        740.9025115966797
+      ],
+      "area": 680037.973970705,
+      "iscrowd": 0,
+      "score": 0.5429732799530029
+    },
+    {
+      "id": 18,
+      "image_id": 67570901,
+      "category_id": 1,
+      "bbox": [
+        577.1954345703125,
+        6.803798675537109,
+        459.871337890625,
+        630.8989601135254
+      ],
+      "area": 290132.348861211,
+      "iscrowd": 0,
+      "score": 0.3695828914642334
+    },
+    {
+      "id": 19,
+      "image_id": 67570901,
+      "category_id": 1,
+      "bbox": [
+        384.24493408203125,
+        64.9572525024414,
+        187.906005859375,
+        428.7168197631836
+      ],
+      "area": 80558.46524643339,
+      "iscrowd": 0,
+      "score": 0.3511311411857605
+    },
+    {
+      "id": 20,
+      "image_id": 67570901,
+      "category_id": 1,
+      "bbox": [
+        582.3397827148438,
+        137.7061767578125,
+        192.59356689453125,
+        462.49725341796875
+      ],
+      "area": 89073.99571469054,
+      "iscrowd": 0,
+      "score": 0.2691337466239929
+    },
+    {
+      "id": 21,
+      "image_id": 71404469,
+      "category_id": 1,
+      "bbox": [
+        353.07464599609375,
+        4.261163711547852,
+        607.4172973632812,
+        836.3361873626709
+      ],
+      "area": 508005.0666149444,
+      "iscrowd": 0,
+      "score": 0.3968285620212555
+    },
+    {
+      "id": 22,
+      "image_id": 79735780,
+      "category_id": 1,
+      "bbox": [
+        542.4175415039062,
+        223.80926513671875,
+        592.8475952148438,
+        708.9158325195312
+      ],
+      "area": 420279.046518933,
+      "iscrowd": 0,
+      "score": 0.4657847285270691
+    },
+    {
+      "id": 23,
+      "image_id": 79735780,
+      "category_id": 1,
+      "bbox": [
+        149.95993041992188,
+        169.34088134765625,
+        450.6831359863281,
+        506.67034912109375
+      ],
+      "area": 228347.78185318224,
+      "iscrowd": 0,
+      "score": 0.3380924463272095
+    },
+    {
+      "id": 24,
+      "image_id": 79735780,
+      "category_id": 1,
+      "bbox": [
+        338.2742919921875,
+        194.488037109375,
+        267.519775390625,
+        408.39849853515625
+      ],
+      "area": 109254.6745979935,
+      "iscrowd": 0,
+      "score": 0.297708123922348
+    },
+    {
+      "id": 25,
+      "image_id": 79735781,
+      "category_id": 1,
+      "bbox": [
+        12.465629577636719,
+        207.5978546142578,
+        603.7847366333008,
+        698.7899017333984
+      ],
+      "area": 421918.6767801101,
+      "iscrowd": 0,
+      "score": 0.4631921052932739
+    },
+    {
+      "id": 26,
+      "image_id": 79735781,
+      "category_id": 1,
+      "bbox": [
+        652.580322265625,
+        108.39961242675781,
+        574.2896728515625,
+        668.4598846435547
+      ],
+      "area": 383889.6084663402,
+      "iscrowd": 0,
+      "score": 0.4056624472141266
+    },
+    {
+      "id": 27,
+      "image_id": 79735788,
+      "category_id": 1,
+      "bbox": [
+        23.814117431640625,
+        12.47715950012207,
+        1136.6386413574219,
+        1557.123914718628
+      ],
+      "area": 1769887.2108509312,
+      "iscrowd": 0,
+      "score": 0.6181550621986389
+    },
+    {
+      "id": 28,
+      "image_id": 79735788,
+      "category_id": 1,
+      "bbox": [
+        14.62501335144043,
+        221.57916259765625,
+        598.7549915313721,
+        862.9151000976562
+      ],
+      "area": 516674.72345126525,
+      "iscrowd": 0,
+      "score": 0.32328444719314575
+    },
+    {
+      "id": 29,
+      "image_id": 79735797,
+      "category_id": 1,
+      "bbox": [
+        147.10604858398438,
+        6.550226211547852,
+        908.6554260253906,
+        947.5935115814209
+      ],
+      "area": 861035.985964912,
+      "iscrowd": 0,
+      "score": 0.3759708106517792
+    },
+    {
+      "id": 30,
+      "image_id": 79735797,
+      "category_id": 1,
+      "bbox": [
+        613.5193481445312,
+        5.209236145019531,
+        438.56610107421875,
+        548.699089050293
+      ],
+      "area": 240640.82014776254,
+      "iscrowd": 0,
+      "score": 0.27445319294929504
+    },
+    {
+      "id": 31,
+      "image_id": 79735797,
+      "category_id": 1,
+      "bbox": [
+        305.6860046386719,
+        468.8409118652344,
+        459.2018127441406,
+        328.2926940917969
+      ],
+      "area": 150752.60023761075,
+      "iscrowd": 0,
+      "score": 0.2605609893798828
+    },
+    {
+      "id": 32,
+      "image_id": 88158536,
+      "category_id": 1,
+      "bbox": [
+        10.742874145507812,
+        6.868565559387207,
+        1024.0096893310547,
+        870.8794813156128
+      ],
+      "area": 891789.0271067907,
+      "iscrowd": 0,
+      "score": 0.5824235677719116
+    },
+    {
+      "id": 33,
+      "image_id": 88158536,
+      "category_id": 1,
+      "bbox": [
+        564.4060668945312,
+        16.36972999572754,
+        471.94732666015625,
+        628.4149379730225
+      ],
+      "area": 296578.75000967586,
+      "iscrowd": 0,
+      "score": 0.36348018050193787
+    },
+    {
+      "id": 34,
+      "image_id": 6669712,
+      "category_id": 1,
+      "bbox": [
+        260.99578857421875,
+        222.08143615722656,
+        1012.5700073242188,
+        729.8079071044922
+      ],
+      "area": 738981.5978420684,
+      "iscrowd": 0,
+      "score": 0.6686044335365295
+    },
+    {
+      "id": 35,
+      "image_id": 6669712,
+      "category_id": 1,
+      "bbox": [
+        868.0557250976562,
+        249.02598571777344,
+        405.89923095703125,
+        703.6519927978516
+      ],
+      "area": 285611.80273803044,
+      "iscrowd": 0,
+      "score": 0.37003761529922485
+    },
+    {
+      "id": 36,
+      "image_id": 6669713,
+      "category_id": 1,
+      "bbox": [
+        3.867340087890625,
+        165.18795776367188,
+        613.8912658691406,
+        395.6875305175781
+      ],
+      "area": 242909.11899807025,
+      "iscrowd": 0,
+      "score": 0.4028823971748352
+    },
+    {
+      "id": 37,
+      "image_id": 6669713,
+      "category_id": 1,
+      "bbox": [
+        690.5963134765625,
+        412.12762451171875,
+        583.3463134765625,
+        525.8895263671875
+      ],
+      "area": 306775.71650223434,
+      "iscrowd": 0,
+      "score": 0.34346911311149597
+    },
+    {
+      "id": 38,
+      "image_id": 6669714,
+      "category_id": 1,
+      "bbox": [
+        552.3638305664062,
+        263.21856689453125,
+        720.9905395507812,
+        530.2718505859375
+      ],
+      "area": 382320.98766254634,
+      "iscrowd": 0,
+      "score": 0.49312809109687805
+    },
+    {
+      "id": 39,
+      "image_id": 6669714,
+      "category_id": 1,
+      "bbox": [
+        4.1608428955078125,
+        168.9073028564453,
+        456.07066345214844,
+        469.97019958496094
+      ],
+      "area": 214339.62072745175,
+      "iscrowd": 0,
+      "score": 0.4434099793434143
+    },
+    {
+      "id": 40,
+      "image_id": 6669715,
+      "category_id": 1,
+      "bbox": [
+        52.15830993652344,
+        28.880977630615234,
+        1140.736343383789,
+        1559.1003456115723
+      ],
+      "area": 1778522.4272213466,
+      "iscrowd": 0,
+      "score": 0.6653030514717102
+    },
+    {
+      "id": 41,
+      "image_id": 6669715,
+      "category_id": 1,
+      "bbox": [
+        53.547691345214844,
+        27.936004638671875,
+        879.4084243774414,
+        626.1582946777344
+      ],
+      "area": 550648.879333412,
+      "iscrowd": 0,
+      "score": 0.34668681025505066
+    },
+    {
+      "id": 42,
+      "image_id": 13185886,
+      "category_id": 1,
+      "bbox": [
+        189.38739013671875,
+        504.55609130859375,
+        799.5737915039062,
+        338.8089599609375
+      ],
+      "area": 270902.76471146196,
+      "iscrowd": 0,
+      "score": 0.3103591799736023
+    },
+    {
+      "id": 43,
+      "image_id": 13185886,
+      "category_id": 1,
+      "bbox": [
+        390.74993896484375,
+        19.75139617919922,
+        467.88409423828125,
+        580.6102981567383
+      ],
+      "area": 271658.3234584839,
+      "iscrowd": 0,
+      "score": 0.2997065484523773
+    },
+    {
+      "id": 44,
+      "image_id": 16704882,
+      "category_id": 1,
+      "bbox": [
+        125.01228332519531,
+        17.499774932861328,
+        402.94187927246094,
+        514.4228324890137
+      ],
+      "area": 207282.50286378554,
+      "iscrowd": 0,
+      "score": 0.5619626641273499
+    },
+    {
+      "id": 45,
+      "image_id": 19069040,
+      "category_id": 1,
+      "bbox": [
+        561.0650024414062,
+        220.06314086914062,
+        714.3831176757812,
+        666.1714782714844
+      ],
+      "area": 475901.657554267,
+      "iscrowd": 0,
+      "score": 0.44646787643432617
+    },
+    {
+      "id": 46,
+      "image_id": 19069040,
+      "category_id": 1,
+      "bbox": [
+        12.638988494873047,
+        278.6540222167969,
+        522.5063362121582,
+        370.4379577636719
+      ],
+      "area": 193556.1801050104,
+      "iscrowd": 0,
+      "score": 0.4065448045730591
+    },
+    {
+      "id": 47,
+      "image_id": 19069040,
+      "category_id": 1,
+      "bbox": [
+        705.1424560546875,
+        228.72360229492188,
+        417.461181640625,
+        447.5671081542969
+      ],
+      "area": 186841.89383357018,
+      "iscrowd": 0,
+      "score": 0.26614442467689514
+    },
+    {
+      "id": 48,
+      "image_id": 22665746,
+      "category_id": 1,
+      "bbox": [
+        332.76007080078125,
+        13.251018524169922,
+        688.301025390625,
+        1210.21626663208
+      ],
+      "area": 832993.0972672747,
+      "iscrowd": 0,
+      "score": 0.580877423286438
+    },
+    {
+      "id": 49,
+      "image_id": 22665746,
+      "category_id": 1,
+      "bbox": [
+        507.06768798828125,
+        40.38264846801758,
+        515.1939697265625,
+        702.0897026062012
+      ],
+      "area": 361712.3809898305,
+      "iscrowd": 0,
+      "score": 0.3130522668361664
+    },
+    {
+      "id": 50,
+      "image_id": 26037601,
+      "category_id": 1,
+      "bbox": [
+        6.521453857421875,
+        13.282899856567383,
+        1265.3589172363281,
+        935.1789531707764
+      ],
+      "area": 1183337.0276063764,
+      "iscrowd": 0,
+      "score": 0.38813164830207825
+    },
+    {
+      "id": 51,
+      "image_id": 26037601,
+      "category_id": 1,
+      "bbox": [
+        659.0044555664062,
+        9.590263366699219,
+        612.0792846679688,
+        269.1967239379883
+      ],
+      "area": 164769.73822292453,
+      "iscrowd": 0,
+      "score": 0.2983417809009552
+    },
+    {
+      "id": 52,
+      "image_id": 26043409,
+      "category_id": 1,
+      "bbox": [
+        40.042991638183594,
+        40.53986358642578,
+        1211.4872817993164,
+        905.9482955932617
+      ],
+      "area": 1097544.8380790043,
+      "iscrowd": 0,
+      "score": 0.45985859632492065
+    },
+    {
+      "id": 53,
+      "image_id": 38288799,
+      "category_id": 1,
+      "bbox": [
+        3.265172243118286,
+        834.7364501953125,
+        300.65139269828796,
+        307.4617919921875
+      ],
+      "area": 92438.8159639625,
+      "iscrowd": 0,
+      "score": 0.4046761989593506
+    },
+    {
+      "id": 54,
+      "image_id": 38288799,
+      "category_id": 1,
+      "bbox": [
+        147.99093627929688,
+        591.926513671875,
+        318.78167724609375,
+        276.47900390625
+      ],
+      "area": 88136.44058856368,
+      "iscrowd": 0,
+      "score": 0.36476022005081177
+    },
+    {
+      "id": 55,
+      "image_id": 38288799,
+      "category_id": 1,
+      "bbox": [
+        2.9916718006134033,
+        1169.4373779296875,
+        355.8719756603241,
+        422.76025390625
+      ],
+      "area": 150448.52678827744,
+      "iscrowd": 0,
+      "score": 0.3235592842102051
+    },
+    {
+      "id": 56,
+      "image_id": 38288799,
+      "category_id": 1,
+      "bbox": [
+        630.2727661132812,
+        803.1259765625,
+        488.04046630859375,
+        640.93505859375
+      ],
+      "area": 312802.2448696196,
+      "iscrowd": 0,
+      "score": 0.3229852318763733
+    },
+    {
+      "id": 57,
+      "image_id": 38288799,
+      "category_id": 1,
+      "bbox": [
+        301.26605224609375,
+        235.84983825683594,
+        251.700439453125,
+        300.5847930908203
+      ],
+      "area": 75657.32451388612,
+      "iscrowd": 0,
+      "score": 0.3076421916484833
+    },
+    {
+      "id": 58,
+      "image_id": 38288799,
+      "category_id": 1,
+      "bbox": [
+        632.8411865234375,
+        900.3306274414062,
+        483.9129638671875,
+        295.72589111328125
+      ],
+      "area": 143105.5924608931,
+      "iscrowd": 0,
+      "score": 0.2775954604148865
+    },
+    {
+      "id": 59,
+      "image_id": 38288799,
+      "category_id": 1,
+      "bbox": [
+        741.9222412109375,
+        532.6989135742188,
+        312.4390869140625,
+        335.6571044921875
+      ],
+      "area": 104872.39924375713,
+      "iscrowd": 0,
+      "score": 0.26521962881088257
+    },
+    {
+      "id": 60,
+      "image_id": 51872404,
+      "category_id": 1,
+      "bbox": [
+        436.3577880859375,
+        191.17141723632812,
+        347.94366455078125,
+        415.0742492675781
+      ],
+      "area": 144422.45535082556,
+      "iscrowd": 0,
+      "score": 0.3587415814399719
+    },
+    {
+      "id": 61,
+      "image_id": 51872404,
+      "category_id": 1,
+      "bbox": [
+        47.86052703857422,
+        20.18016242980957,
+        717.5346755981445,
+        671.2243785858154
+      ],
+      "area": 481626.76674213924,
+      "iscrowd": 0,
+      "score": 0.3255663812160492
+    },
+    {
+      "id": 62,
+      "image_id": 51872404,
+      "category_id": 1,
+      "bbox": [
+        734.144775390625,
+        163.4571533203125,
+        392.414794921875,
+        640.3155517578125
+      ],
+      "area": 251269.29592832923,
+      "iscrowd": 0,
+      "score": 0.2860255241394043
+    },
+    {
+      "id": 63,
+      "image_id": 77091660,
+      "category_id": 1,
+      "bbox": [
+        426.7803955078125,
+        221.7791290283203,
+        294.087158203125,
+        313.2707977294922
+      ],
+      "area": 92128.91865229234,
+      "iscrowd": 0,
+      "score": 0.4866851270198822
+    },
+    {
+      "id": 64,
+      "image_id": 77091660,
+      "category_id": 1,
+      "bbox": [
+        255.64979553222656,
+        404.7244873046875,
+        178.93272399902344,
+        397.72967529296875
+      ],
+      "area": 71166.85421541799,
+      "iscrowd": 0,
+      "score": 0.2973417043685913
+    },
+    {
+      "id": 65,
+      "image_id": 82977661,
+      "category_id": 1,
+      "bbox": [
+        244.7740020751953,
+        36.65298843383789,
+        423.7518768310547,
+        606.6036643981934
+      ],
+      "area": 257049.44128132967,
+      "iscrowd": 0,
+      "score": 0.7236877679824829
+    },
+    {
+      "id": 66,
+      "image_id": 82977661,
+      "category_id": 1,
+      "bbox": [
+        230.8706512451172,
+        38.86215591430664,
+        441.09925842285156,
+        212.0703239440918
+      ],
+      "area": 93544.0626252328,
+      "iscrowd": 0,
+      "score": 0.3700229525566101
+    },
+    {
+      "id": 67,
+      "image_id": 83806181,
+      "category_id": 1,
+      "bbox": [
+        260.1911926269531,
+        293.5248718261719,
+        412.4851989746094,
+        550.0369567871094
+      ],
+      "area": 226882.10356371943,
+      "iscrowd": 0,
+      "score": 0.4106752574443817
+    },
+    {
+      "id": 68,
+      "image_id": 83806181,
+      "category_id": 1,
+      "bbox": [
+        781.9930419921875,
+        368.115234375,
+        491.2236328125,
+        480.50732421875
+      ],
+      "area": 236036.55339574814,
+      "iscrowd": 0,
+      "score": 0.28080394864082336
+    },
+    {
+      "id": 69,
+      "image_id": 83806182,
+      "category_id": 1,
+      "bbox": [
+        554.3009033203125,
+        7.15421199798584,
+        426.04388427734375,
+        699.9692621231079
+      ],
+      "area": 298217.6233096751,
+      "iscrowd": 0,
+      "score": 0.4187626540660858
+    },
+    {
+      "id": 70,
+      "image_id": 83806182,
+      "category_id": 1,
+      "bbox": [
+        123.8028335571289,
+        4.896971702575684,
+        338.8723678588867,
+        482.09771823883057
+      ],
+      "area": 163369.59531895892,
+      "iscrowd": 0,
+      "score": 0.3968803584575653
+    },
+    {
+      "id": 71,
+      "image_id": 83806190,
+      "category_id": 1,
+      "bbox": [
+        51.01602554321289,
+        116.30364227294922,
+        559.7329368591309,
+        598.6008987426758
+      ],
+      "area": 335056.63905975316,
+      "iscrowd": 0,
+      "score": 0.4710935354232788
+    },
+    {
+      "id": 72,
+      "image_id": 83806190,
+      "category_id": 1,
+      "bbox": [
+        51.031532287597656,
+        103.89126586914062,
+        892.0996932983398,
+        845.7093811035156
+      ],
+      "area": 754457.0795019751,
+      "iscrowd": 0,
+      "score": 0.2812541425228119
+    },
+    {
+      "id": 73,
+      "image_id": 83922331,
+      "category_id": 1,
+      "bbox": [
+        16.347980499267578,
+        213.2479705810547,
+        443.9300346374512,
+        537.4131622314453
+      ],
+      "area": 238573.84372402768,
+      "iscrowd": 0,
+      "score": 0.4364772439002991
+    },
+    {
+      "id": 74,
+      "image_id": 83922331,
+      "category_id": 1,
+      "bbox": [
+        92.18578338623047,
+        216.90989685058594,
+        257.1341018676758,
+        286.23353576660156
+      ],
+      "area": 73600.40314375435,
+      "iscrowd": 0,
+      "score": 0.3083847463130951
+    },
+    {
+      "id": 75,
+      "image_id": 106629658,
+      "category_id": 1,
+      "bbox": [
+        126.9130859375,
+        269.3702087402344,
+        363.07342529296875,
+        685.6681823730469
+      ],
+      "area": 248947.8955885861,
+      "iscrowd": 0,
+      "score": 0.5111203789710999
+    },
+    {
+      "id": 76,
+      "image_id": 106629658,
+      "category_id": 1,
+      "bbox": [
+        473.3929748535156,
+        70.83248901367188,
+        333.2172546386719,
+        639.4969177246094
+      ],
+      "area": 213091.40727408696,
+      "iscrowd": 0,
+      "score": 0.42815858125686646
+    },
+    {
+      "id": 77,
+      "image_id": 106629658,
+      "category_id": 1,
+      "bbox": [
+        782.7781982421875,
+        60.53243637084961,
+        491.3631591796875,
+        559.7076148986816
+      ],
+      "area": 275019.70187354414,
+      "iscrowd": 0,
+      "score": 0.3708786070346832
+    },
+    {
+      "id": 78,
+      "image_id": 107863685,
+      "category_id": 1,
+      "bbox": [
+        25.7799129486084,
+        23.603296279907227,
+        1202.685541152954,
+        1543.9123287200928
+      ],
+      "area": 1856841.0345594424,
+      "iscrowd": 0,
+      "score": 0.6061614155769348
+    },
+    {
+      "id": 79,
+      "image_id": 107863685,
+      "category_id": 1,
+      "bbox": [
+        42.0414924621582,
+        24.29397201538086,
+        1186.2734489440918,
+        691.7218360900879
+      ],
+      "area": 820571.2482085283,
+      "iscrowd": 0,
+      "score": 0.35987409949302673
+    },
+    {
+      "id": 80,
+      "image_id": 110344510,
+      "category_id": 1,
+      "bbox": [
+        32.416473388671875,
+        123.21659088134766,
+        521.6528625488281,
+        462.8131332397461
+      ],
+      "area": 241427.79577970575,
+      "iscrowd": 0,
+      "score": 0.6540242433547974
+    },
+    {
+      "id": 81,
+      "image_id": 114686484,
+      "category_id": 1,
+      "bbox": [
+        3.8284683227539062,
+        192.71385192871094,
+        863.4298324584961,
+        642.1562042236328
+      ],
+      "area": 554456.8238249951,
+      "iscrowd": 0,
+      "score": 0.4888884425163269
+    },
+    {
+      "id": 82,
+      "image_id": 114686484,
+      "category_id": 1,
+      "bbox": [
+        4.854240417480469,
+        193.81881713867188,
+        578.8857498168945,
+        460.4449157714844
+      ],
+      "area": 266545.0003157526,
+      "iscrowd": 0,
+      "score": 0.3329218029975891
+    },
+    {
+      "id": 83,
+      "image_id": 132339799,
+      "category_id": 1,
+      "bbox": [
+        345.2569885253906,
+        2.9978997707366943,
+        894.2742614746094,
+        813.6517584323883
+      ],
+      "area": 727627.8253696413,
+      "iscrowd": 0,
+      "score": 0.6608043909072876
+    },
+    {
+      "id": 84,
+      "image_id": 132339799,
+      "category_id": 1,
+      "bbox": [
+        344.90771484375,
+        28.785572052001953,
+        608.665771484375,
+        261.37751388549805
+      ],
+      "area": 159091.5461377846,
+      "iscrowd": 0,
+      "score": 0.38082969188690186
+    },
+    {
+      "id": 85,
+      "image_id": 23248790,
+      "category_id": 1,
+      "bbox": [
+        266.56573486328125,
+        213.82830810546875,
+        625.2352905273438,
+        506.8905029296875
+      ],
+      "area": 316925.83086479455,
+      "iscrowd": 0,
+      "score": 0.3927745819091797
+    },
+    {
+      "id": 86,
+      "image_id": 23248790,
+      "category_id": 1,
+      "bbox": [
+        481.08331298828125,
+        242.99989318847656,
+        360.1129150390625,
+        366.9199676513672
+      ],
+      "area": 132132.61913697235,
+      "iscrowd": 0,
+      "score": 0.26746290922164917
+    },
+    {
+      "id": 87,
+      "image_id": 23248792,
+      "category_id": 1,
+      "bbox": [
+        26.444244384765625,
+        12.048969268798828,
+        895.7136535644531,
+        936.2446098327637
+      ],
+      "area": 838607.0801033307,
+      "iscrowd": 0,
+      "score": 0.47198572754859924
+    },
+    {
+      "id": 88,
+      "image_id": 23248792,
+      "category_id": 1,
+      "bbox": [
+        591.4000854492188,
+        265.268310546875,
+        291.85272216796875,
+        683.0614624023438
+      ],
+      "area": 199353.34721015766,
+      "iscrowd": 0,
+      "score": 0.30111607909202576
+    },
+    {
+      "id": 89,
+      "image_id": 23248795,
+      "category_id": 1,
+      "bbox": [
+        252.78887939453125,
+        95.60414123535156,
+        767.1073608398438,
+        855.1839447021484
+      ],
+      "area": 656017.898853072,
+      "iscrowd": 0,
+      "score": 0.3782512843608856
+    },
+    {
+      "id": 90,
+      "image_id": 23248797,
+      "category_id": 1,
+      "bbox": [
+        37.78339385986328,
+        5.169582366943359,
+        1215.3674850463867,
+        942.2901954650879
+      ],
+      "area": 1145228.865046272,
+      "iscrowd": 0,
+      "score": 0.3388816714286804
+    },
+    {
+      "id": 91,
+      "image_id": 23248797,
+      "category_id": 1,
+      "bbox": [
+        397.4238586425781,
+        224.15931701660156,
+        643.7362976074219,
+        527.3661956787109
+      ],
+      "area": 339484.76228952454,
+      "iscrowd": 0,
+      "score": 0.30275198817253113
+    },
+    {
+      "id": 92,
+      "image_id": 23248797,
+      "category_id": 1,
+      "bbox": [
+        50.307273864746094,
+        3.408794403076172,
+        713.3549575805664,
+        512.6506538391113
+      ],
+      "area": 365701.88542304887,
+      "iscrowd": 0,
+      "score": 0.26988649368286133
+    },
+    {
+      "id": 93,
+      "image_id": 23248798,
+      "category_id": 1,
+      "bbox": [
+        306.5790100097656,
+        3.582487106323242,
+        708.1728820800781,
+        729.2993488311768
+      ],
+      "area": 516470.0217608987,
+      "iscrowd": 0,
+      "score": 0.45524439215660095
+    },
+    {
+      "id": 94,
+      "image_id": 23248798,
+      "category_id": 1,
+      "bbox": [
+        303.4708251953125,
+        145.6930694580078,
+        366.276123046875,
+        450.3212127685547
+      ],
+      "area": 164941.9079386331,
+      "iscrowd": 0,
+      "score": 0.27423346042633057
+    },
+    {
+      "id": 95,
+      "image_id": 23248801,
+      "category_id": 1,
+      "bbox": [
+        69.37732696533203,
+        25.636568069458008,
+        1199.3373947143555,
+        916.4327068328857
+      ],
+      "area": 1099112.0150439779,
+      "iscrowd": 0,
+      "score": 0.3192877173423767
+    },
+    {
+      "id": 96,
+      "image_id": 23248802,
+      "category_id": 1,
+      "bbox": [
+        5.301551818847656,
+        4.957408905029297,
+        1265.5645370483398,
+        915.406421661377
+      ],
+      "area": 1158505.904240958,
+      "iscrowd": 0,
+      "score": 0.3602261543273926
+    },
+    {
+      "id": 97,
+      "image_id": 23248803,
+      "category_id": 1,
+      "bbox": [
+        241.21957397460938,
+        3.473052978515625,
+        573.1505432128906,
+        946.2251281738281
+      ],
+      "area": 542329.4462145166,
+      "iscrowd": 0,
+      "score": 0.36976808309555054
+    },
+    {
+      "id": 98,
+      "image_id": 23248803,
+      "category_id": 1,
+      "bbox": [
+        245.32308959960938,
+        254.5174560546875,
+        284.3351135253906,
+        691.326171875
+      ],
+      "area": 196568.30556315184,
+      "iscrowd": 0,
+      "score": 0.27599871158599854
+    },
+    {
+      "id": 99,
+      "image_id": 23248805,
+      "category_id": 1,
+      "bbox": [
+        881.8602905273438,
+        229.95558166503906,
+        392.89337158203125,
+        594.2657928466797
+      ],
+      "area": 233483.09096740093,
+      "iscrowd": 0,
+      "score": 0.3286512494087219
+    },
+    {
+      "id": 100,
+      "image_id": 23248805,
+      "category_id": 1,
+      "bbox": [
+        581.8917236328125,
+        193.18438720703125,
+        146.9300537109375,
+        460.6571044921875
+      ],
+      "area": 67684.37310536206,
+      "iscrowd": 0,
+      "score": 0.2852229177951813
+    },
+    {
+      "id": 101,
+      "image_id": 23248806,
+      "category_id": 1,
+      "bbox": [
+        278.3248596191406,
+        2.9498291015625,
+        532.4538879394531,
+        837.3023681640625
+      ],
+      "area": 445824.90130986646,
+      "iscrowd": 0,
+      "score": 0.6855033040046692
+    },
+    {
+      "id": 102,
+      "image_id": 23248806,
+      "category_id": 1,
+      "bbox": [
+        477.685791015625,
+        127.4131088256836,
+        307.88116455078125,
+        691.7077407836914
+      ],
+      "area": 212963.78476127284,
+      "iscrowd": 0,
+      "score": 0.29430216550827026
+    },
+    {
+      "id": 103,
+      "image_id": 23248807,
+      "category_id": 1,
+      "bbox": [
+        82.39730834960938,
+        14.725427627563477,
+        968.3408508300781,
+        929.9747676849365
+      ],
+      "area": 900532.5577905357,
+      "iscrowd": 0,
+      "score": 0.45905402302742004
+    },
+    {
+      "id": 104,
+      "image_id": 23248844,
+      "category_id": 1,
+      "bbox": [
+        181.08523559570312,
+        26.184310913085938,
+        588.2763366699219,
+        925.0178375244141
+      ],
+      "area": 544166.1048131953,
+      "iscrowd": 0,
+      "score": 0.5722899436950684
+    },
+    {
+      "id": 105,
+      "image_id": 23248845,
+      "category_id": 1,
+      "bbox": [
+        30.767173767089844,
+        39.160850524902344,
+        773.8037490844727,
+        913.7513809204102
+      ],
+      "area": 707064.2442873274,
+      "iscrowd": 0,
+      "score": 0.5239819288253784
+    },
+    {
+      "id": 106,
+      "image_id": 23248845,
+      "category_id": 1,
+      "bbox": [
+        124.98912811279297,
+        36.40252685546875,
+        678.755256652832,
+        237.22479248046875
+      ],
+      "area": 161017.57490449538,
+      "iscrowd": 0,
+      "score": 0.350380003452301
+    },
+    {
+      "id": 107,
+      "image_id": 75576879,
+      "category_id": 1,
+      "bbox": [
+        3.3428573608398438,
+        3.600379467010498,
+        575.4014053344727,
+        559.210533618927
+      ],
+      "area": 321770.52692217095,
+      "iscrowd": 0,
+      "score": 0.3647916913032532
+    },
+    {
+      "id": 108,
+      "image_id": 75576879,
+      "category_id": 1,
+      "bbox": [
+        13.315467834472656,
+        8.238510131835938,
+        1034.5837020874023,
+        836.6397857666016
+      ],
+      "area": 865573.8868720218,
+      "iscrowd": 0,
+      "score": 0.3618883490562439
+    },
+    {
+      "id": 109,
+      "image_id": 75576879,
+      "category_id": 1,
+      "bbox": [
+        197.22732543945312,
+        447.0077209472656,
+        793.1426086425781,
+        399.3641052246094
+      ],
+      "area": 316752.68821605574,
+      "iscrowd": 0,
+      "score": 0.3006056845188141
+    },
+    {
+      "id": 110,
+      "image_id": 76891393,
+      "category_id": 1,
+      "bbox": [
+        101.02555847167969,
+        81.8572998046875,
+        266.30604553222656,
+        622.7406005859375
+      ],
+      "area": 165839.5867344048,
+      "iscrowd": 0,
+      "score": 0.39150652289390564
+    },
+    {
+      "id": 111,
+      "image_id": 76891393,
+      "category_id": 1,
+      "bbox": [
+        518.5223999023438,
+        129.6178436279297,
+        359.65936279296875,
+        516.3990631103516
+      ],
+      "area": 185727.7579851551,
+      "iscrowd": 0,
+      "score": 0.3541968762874603
+    },
+    {
+      "id": 112,
+      "image_id": 76891393,
+      "category_id": 1,
+      "bbox": [
+        847.9559936523438,
+        180.1082305908203,
+        414.74322509765625,
+        415.6127166748047
+      ],
+      "area": 172372.55850530695,
+      "iscrowd": 0,
+      "score": 0.31724366545677185
+    },
+    {
+      "id": 113,
+      "image_id": 79553342,
+      "category_id": 1,
+      "bbox": [
+        93.91860961914062,
+        71.85427856445312,
+        1053.5993347167969,
+        854.8752136230469
+      ],
+      "area": 900695.9563391218,
+      "iscrowd": 0,
+      "score": 0.5049107074737549
+    },
+    {
+      "id": 114,
+      "image_id": 89155007,
+      "category_id": 1,
+      "bbox": [
+        418.8670349121094,
+        4.091495037078857,
+        692.6915588378906,
+        841.4871182441711
+      ],
+      "area": 582891.0236785593,
+      "iscrowd": 0,
+      "score": 0.48481038212776184
+    },
+    {
+      "id": 115,
+      "image_id": 179690068,
+      "category_id": 1,
+      "bbox": [
+        473.2076416015625,
+        179.4096221923828,
+        599.6552734375,
+        724.8155975341797
+      ],
+      "area": 434639.4953311235,
+      "iscrowd": 0,
+      "score": 0.4701211154460907
+    },
+    {
+      "id": 116,
+      "image_id": 342907,
+      "category_id": 1,
+      "bbox": [
+        566.350341796875,
+        1.9024090766906738,
+        318.645751953125,
+        502.0076251029968
+      ],
+      "area": 159962.5971871469,
+      "iscrowd": 0,
+      "score": 0.3277285397052765
+    },
+    {
+      "id": 117,
+      "image_id": 342907,
+      "category_id": 1,
+      "bbox": [
+        827.3601684570312,
+        18.589588165283203,
+        276.47967529296875,
+        444.7689323425293
+      ],
+      "area": 122969.56999446289,
+      "iscrowd": 0,
+      "score": 0.30725935101509094
+    },
+    {
+      "id": 118,
+      "image_id": 342907,
+      "category_id": 1,
+      "bbox": [
+        29.672508239746094,
+        4.720725059509277,
+        1073.2341079711914,
+        838.143593788147
+      ],
+      "area": 899524.2922309905,
+      "iscrowd": 0,
+      "score": 0.3059828579425812
+    },
+    {
+      "id": 119,
+      "image_id": 342907,
+      "category_id": 1,
+      "bbox": [
+        197.88328552246094,
+        102.85963439941406,
+        376.63636779785156,
+        215.25917053222656
+      ],
+      "area": 81074.43212443613,
+      "iscrowd": 0,
+      "score": 0.2946503460407257
+    },
+    {
+      "id": 120,
+      "image_id": 342907,
+      "category_id": 1,
+      "bbox": [
+        165.40902709960938,
+        99.7404556274414,
+        508.2043151855469,
+        658.8453598022461
+      ],
+      "area": 334828.0548914757,
+      "iscrowd": 0,
+      "score": 0.2630936801433563
+    },
+    {
+      "id": 121,
+      "image_id": 7048995,
+      "category_id": 1,
+      "bbox": [
+        127.3860092163086,
+        68.83450317382812,
+        514.6396255493164,
+        622.4803161621094
+      ],
+      "area": 320353.03682148806,
+      "iscrowd": 0,
+      "score": 0.49577128887176514
+    },
+    {
+      "id": 122,
+      "image_id": 15051415,
+      "category_id": 1,
+      "bbox": [
+        460.58599853515625,
+        13.478507995605469,
+        756.4963989257812,
+        937.712043762207
+      ],
+      "area": 709375.7843354442,
+      "iscrowd": 0,
+      "score": 0.5568881034851074
+    },
+    {
+      "id": 123,
+      "image_id": 22665740,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        146.83456420898438,
+        639.917724609375,
+        332.3396911621094
+      ],
+      "area": 212670.05896583945,
+      "iscrowd": 0,
+      "score": 0.46079859137535095
+    },
+    {
+      "id": 124,
+      "image_id": 29499532,
+      "category_id": 1,
+      "bbox": [
+        306.617919921875,
+        403.7823791503906,
+        671.052978515625,
+        550.4132995605469
+      ],
+      "area": 369356.48408471793,
+      "iscrowd": 0,
+      "score": 0.4428221583366394
+    },
+    {
+      "id": 125,
+      "image_id": 29499597,
+      "category_id": 1,
+      "bbox": [
+        7.917916774749756,
+        301.2132568359375,
+        755.2174592018127,
+        790.978759765625
+      ],
+      "area": 597360.9692327963,
+      "iscrowd": 0,
+      "score": 0.4446437358856201
+    },
+    {
+      "id": 126,
+      "image_id": 29499597,
+      "category_id": 1,
+      "bbox": [
+        5.98139762878418,
+        268.98004150390625,
+        1184.6794910430908,
+        1086.3821411132812
+      ],
+      "area": 1287014.6420123852,
+      "iscrowd": 0,
+      "score": 0.31047090888023376
+    },
+    {
+      "id": 127,
+      "image_id": 37966826,
+      "category_id": 1,
+      "bbox": [
+        4.0654754638671875,
+        4.952459335327148,
+        604.8142852783203,
+        938.3569278717041
+      ],
+      "area": 567531.674666685,
+      "iscrowd": 0,
+      "score": 0.5029994249343872
+    },
+    {
+      "id": 128,
+      "image_id": 42894901,
+      "category_id": 1,
+      "bbox": [
+        144.4690704345703,
+        6.755503177642822,
+        1124.3945770263672,
+        804.0322775840759
+      ],
+      "area": 904049.5326696937,
+      "iscrowd": 0,
+      "score": 0.5508896708488464
+    },
+    {
+      "id": 129,
+      "image_id": 42894901,
+      "category_id": 1,
+      "bbox": [
+        298.6764221191406,
+        13.546850204467773,
+        718.6006774902344,
+        516.129358291626
+      ],
+      "area": 370890.90654096234,
+      "iscrowd": 0,
+      "score": 0.3362279534339905
+    },
+    {
+      "id": 130,
+      "image_id": 55394508,
+      "category_id": 1,
+      "bbox": [
+        36.021766662597656,
+        3.221522808074951,
+        656.7284774780273,
+        587.623692035675
+      ],
+      "area": 385909.2126006061,
+      "iscrowd": 0,
+      "score": 0.4244633913040161
+    },
+    {
+      "id": 131,
+      "image_id": 55394508,
+      "category_id": 1,
+      "bbox": [
+        144.70237731933594,
+        418.25390625,
+        582.2523345947266,
+        584.00927734375
+      ],
+      "area": 340040.7651583776,
+      "iscrowd": 0,
+      "score": 0.35982879996299744
+    },
+    {
+      "id": 132,
+      "image_id": 77743127,
+      "category_id": 1,
+      "bbox": [
+        100.7425308227539,
+        113.97540283203125,
+        1170.590965270996,
+        807.7521362304688
+      ],
+      "area": 945547.3528497336,
+      "iscrowd": 0,
+      "score": 0.44850456714630127
+    },
+    {
+      "id": 133,
+      "image_id": 114189584,
+      "category_id": 1,
+      "bbox": [
+        84.9542236328125,
+        113.64283752441406,
+        1148.525390625,
+        837.2602386474609
+      ],
+      "area": 961614.6426473558,
+      "iscrowd": 0,
+      "score": 0.4940040707588196
+    },
+    {
+      "id": 134,
+      "image_id": 114189584,
+      "category_id": 1,
+      "bbox": [
+        352.2357177734375,
+        359.1210632324219,
+        490.79345703125,
+        524.0316467285156
+      ],
+      "area": 257191.3034916669,
+      "iscrowd": 0,
+      "score": 0.29025357961654663
+    },
+    {
+      "id": 135,
+      "image_id": 1648392,
+      "category_id": 1,
+      "bbox": [
+        264.4743347167969,
+        338.78570556640625,
+        462.6756896972656,
+        1149.9042358398438
+      ],
+      "area": 532032.7354030069,
+      "iscrowd": 0,
+      "score": 0.35251763463020325
+    },
+    {
+      "id": 136,
+      "image_id": 8030087,
+      "category_id": 1,
+      "bbox": [
+        274.86688232421875,
+        323.437255859375,
+        601.812255859375,
+        630.3094482421875
+      ],
+      "area": 379327.9509361088,
+      "iscrowd": 0,
+      "score": 0.5440710783004761
+    },
+    {
+      "id": 137,
+      "image_id": 8030087,
+      "category_id": 1,
+      "bbox": [
+        288.689208984375,
+        481.0888977050781,
+        355.87744140625,
+        470.1869201660156
+      ],
+      "area": 167328.91813136637,
+      "iscrowd": 0,
+      "score": 0.48617538809776306
+    },
+    {
+      "id": 138,
+      "image_id": 8963791,
+      "category_id": 1,
+      "bbox": [
+        4.1180419921875,
+        185.4078826904297,
+        709.4696044921875,
+        685.5147247314453
+      ],
+      "area": 486351.8606287893,
+      "iscrowd": 0,
+      "score": 0.4250977039337158
+    },
+    {
+      "id": 139,
+      "image_id": 17978420,
+      "category_id": 1,
+      "bbox": [
+        141.68698120117188,
+        112.78755187988281,
+        1043.2615051269531,
+        520.1013641357422
+      ],
+      "area": 542601.7319668359,
+      "iscrowd": 0,
+      "score": 0.37715473771095276
+    },
+    {
+      "id": 140,
+      "image_id": 17978420,
+      "category_id": 1,
+      "bbox": [
+        448.48138427734375,
+        159.18739318847656,
+        692.6848754882812,
+        244.68138122558594
+      ],
+      "area": 169487.09208854567,
+      "iscrowd": 0,
+      "score": 0.3097083866596222
+    },
+    {
+      "id": 141,
+      "image_id": 23220143,
+      "category_id": 1,
+      "bbox": [
+        288.7505187988281,
+        270.6668701171875,
+        372.8539733886719,
+        573.944091796875
+      ],
+      "area": 213997.33512941748,
+      "iscrowd": 0,
+      "score": 0.7815526723861694
+    },
+    {
+      "id": 142,
+      "image_id": 23220143,
+      "category_id": 1,
+      "bbox": [
+        337.0084228515625,
+        269.42059326171875,
+        323.542724609375,
+        231.41934204101562
+      ],
+      "area": 74874.04445125908,
+      "iscrowd": 0,
+      "score": 0.37373682856559753
+    },
+    {
+      "id": 143,
+      "image_id": 25662191,
+      "category_id": 1,
+      "bbox": [
+        69.20872497558594,
+        175.73773193359375,
+        223.9113311767578,
+        429.46966552734375
+      ],
+      "area": 96163.12450826447,
+      "iscrowd": 0,
+      "score": 0.5747115612030029
+    },
+    {
+      "id": 144,
+      "image_id": 25662191,
+      "category_id": 1,
+      "bbox": [
+        401.10614013671875,
+        405.6591491699219,
+        172.3143310546875,
+        214.74417114257812
+      ],
+      "area": 37003.49819832668,
+      "iscrowd": 0,
+      "score": 0.32218843698501587
+    },
+    {
+      "id": 145,
+      "image_id": 32945561,
+      "category_id": 1,
+      "bbox": [
+        638.6248168945312,
+        130.60670471191406,
+        302.7027587890625,
+        256.07579040527344
+      ],
+      "area": 77514.84821476601,
+      "iscrowd": 0,
+      "score": 0.5703295469284058
+    },
+    {
+      "id": 146,
+      "image_id": 32945561,
+      "category_id": 1,
+      "bbox": [
+        639.5653686523438,
+        164.16262817382812,
+        172.57232666015625,
+        221.70199584960938
+      ],
+      "area": 38259.629248967394,
+      "iscrowd": 0,
+      "score": 0.33002424240112305
+    },
+    {
+      "id": 147,
+      "image_id": 32945561,
+      "category_id": 1,
+      "bbox": [
+        768.972900390625,
+        132.40023803710938,
+        174.07611083984375,
+        215.59259033203125
+      ],
+      "area": 37529.5196508877,
+      "iscrowd": 0,
+      "score": 0.30416953563690186
+    },
+    {
+      "id": 148,
+      "image_id": 48468689,
+      "category_id": 1,
+      "bbox": [
+        442.0042724609375,
+        32.637901306152344,
+        806.0308837890625,
+        1114.0829238891602
+      ],
+      "area": 897985.2437566826,
+      "iscrowd": 0,
+      "score": 0.46098795533180237
+    },
+    {
+      "id": 149,
+      "image_id": 48468689,
+      "category_id": 1,
+      "bbox": [
+        448.52435302734375,
+        31.717880249023438,
+        512.2898559570312,
+        577.2030792236328
+      ],
+      "area": 295695.28231342975,
+      "iscrowd": 0,
+      "score": 0.3609090745449066
+    },
+    {
+      "id": 150,
+      "image_id": 54558159,
+      "category_id": 1,
+      "bbox": [
+        43.59199523925781,
+        143.07504272460938,
+        1185.1443328857422,
+        569.2940368652344
+      ],
+      "area": 674695.6015364793,
+      "iscrowd": 0,
+      "score": 0.39351049065589905
+    },
+    {
+      "id": 151,
+      "image_id": 62040470,
+      "category_id": 1,
+      "bbox": [
+        346.8074951171875,
+        30.223377227783203,
+        766.0985107421875,
+        660.7580680847168
+      ],
+      "area": 506205.77192058647,
+      "iscrowd": 0,
+      "score": 0.5341387987136841
+    },
+    {
+      "id": 152,
+      "image_id": 62464455,
+      "category_id": 1,
+      "bbox": [
+        196.42483520507812,
+        80.4266586303711,
+        1073.4695739746094,
+        761.8701553344727
+      ],
+      "area": 817844.4310708658,
+      "iscrowd": 0,
+      "score": 0.4973994493484497
+    },
+    {
+      "id": 153,
+      "image_id": 62464455,
+      "category_id": 1,
+      "bbox": [
+        281.826416015625,
+        107.93177795410156,
+        986.434326171875,
+        273.97276306152344
+      ],
+      "area": 270256.13792004064,
+      "iscrowd": 0,
+      "score": 0.39632317423820496
+    },
+    {
+      "id": 154,
+      "image_id": 71315842,
+      "category_id": 1,
+      "bbox": [
+        556.3096313476562,
+        66.95489501953125,
+        442.0806884765625,
+        632.5491943359375
+      ],
+      "area": 279637.7833273262,
+      "iscrowd": 0,
+      "score": 0.5576701164245605
+    },
+    {
+      "id": 155,
+      "image_id": 71315842,
+      "category_id": 1,
+      "bbox": [
+        271.6440734863281,
+        62.19444274902344,
+        760.9934997558594,
+        1523.0758209228516
+      ],
+      "area": 1159050.7993576094,
+      "iscrowd": 0,
+      "score": 0.38263967633247375
+    },
+    {
+      "id": 156,
+      "image_id": 77061825,
+      "category_id": 1,
+      "bbox": [
+        554.7581176757812,
+        386.86083984375,
+        331.65411376953125,
+        279.87347412109375
+      ],
+      "area": 92821.18902723119,
+      "iscrowd": 0,
+      "score": 0.7760694622993469
+    },
+    {
+      "id": 157,
+      "image_id": 77061826,
+      "category_id": 1,
+      "bbox": [
+        348.354248046875,
+        44.367530822753906,
+        522.0095825195312,
+        734.5293197631836
+      ],
+      "area": 383431.34355793474,
+      "iscrowd": 0,
+      "score": 0.5822712182998657
+    },
+    {
+      "id": 158,
+      "image_id": 77061826,
+      "category_id": 1,
+      "bbox": [
+        522.01708984375,
+        325.71484375,
+        347.3450927734375,
+        415.08367919921875
+      ],
+      "area": 144177.2790601924,
+      "iscrowd": 0,
+      "score": 0.30694422125816345
+    },
+    {
+      "id": 159,
+      "image_id": 77061827,
+      "category_id": 1,
+      "bbox": [
+        171.89926147460938,
+        82.59640502929688,
+        698.7763366699219,
+        764.0545349121094
+      ],
+      "area": 533903.2289219247,
+      "iscrowd": 0,
+      "score": 0.7525815367698669
+    },
+    {
+      "id": 160,
+      "image_id": 77061827,
+      "category_id": 1,
+      "bbox": [
+        383.3575134277344,
+        158.35182189941406,
+        241.79330444335938,
+        639.4299163818359
+      ],
+      "area": 154609.87244190508,
+      "iscrowd": 0,
+      "score": 0.2691575288772583
+    },
+    {
+      "id": 161,
+      "image_id": 88158540,
+      "category_id": 1,
+      "bbox": [
+        247.229736328125,
+        233.7103271484375,
+        285.16015625,
+        511.70672607421875
+      ],
+      "area": 145918.36996150017,
+      "iscrowd": 0,
+      "score": 0.5662503838539124
+    },
+    {
+      "id": 162,
+      "image_id": 79735774,
+      "category_id": 1,
+      "bbox": [
+        49.19075012207031,
+        6.935005187988281,
+        1022.0942840576172,
+        938.9077072143555
+      ],
+      "area": 959652.2008014355,
+      "iscrowd": 0,
+      "score": 0.4016757607460022
+    },
+    {
+      "id": 163,
+      "image_id": 79735774,
+      "category_id": 1,
+      "bbox": [
+        112.0263671875,
+        106.7578125,
+        659.4432983398438,
+        673.2530517578125
+      ],
+      "area": 443972.2130685374,
+      "iscrowd": 0,
+      "score": 0.26424849033355713
+    },
+    {
+      "id": 164,
+      "image_id": 79735776,
+      "category_id": 1,
+      "bbox": [
+        11.882820129394531,
+        12.161951065063477,
+        1256.8671798706055,
+        805.378698348999
+      ],
+      "area": 1012254.0533217655,
+      "iscrowd": 0,
+      "score": 0.33152374625205994
+    },
+    {
+      "id": 165,
+      "image_id": 79735776,
+      "category_id": 1,
+      "bbox": [
+        571.388671875,
+        62.64750671386719,
+        663.987548828125,
+        700.6582794189453
+      ],
+      "area": 465228.373517517,
+      "iscrowd": 0,
+      "score": 0.2840041220188141
+    },
+    {
+      "id": 166,
+      "image_id": 79735789,
+      "category_id": 1,
+      "bbox": [
+        545.40185546875,
+        4.051094055175781,
+        727.1376953125,
+        948.4064865112305
+      ],
+      "area": 689622.1068212017,
+      "iscrowd": 0,
+      "score": 0.44401559233665466
+    },
+    {
+      "id": 167,
+      "image_id": 79735793,
+      "category_id": 1,
+      "bbox": [
+        247.47515869140625,
+        4.5192718505859375,
+        916.5570678710938,
+        950.3381500244141
+      ],
+      "area": 871039.1482724166,
+      "iscrowd": 0,
+      "score": 0.5148283243179321
+    },
+    {
+      "id": 168,
+      "image_id": 79735793,
+      "category_id": 1,
+      "bbox": [
+        5.244789123535156,
+        4.369511604309082,
+        371.4747543334961,
+        476.56231212615967
+      ],
+      "area": 177030.86782166804,
+      "iscrowd": 0,
+      "score": 0.2611638903617859
+    },
+    {
+      "id": 169,
+      "image_id": 6454641,
+      "category_id": 1,
+      "bbox": [
+        177.30731201171875,
+        191.6594696044922,
+        1040.0774536132812,
+        758.7779083251953
+      ],
+      "area": 789187.7947488809,
+      "iscrowd": 0,
+      "score": 0.3973221182823181
+    },
+    {
+      "id": 170,
+      "image_id": 27397677,
+      "category_id": 1,
+      "bbox": [
+        277.9661865234375,
+        51.912086486816406,
+        926.2039794921875,
+        1403.660057067871
+      ],
+      "area": 1300075.5307104932,
+      "iscrowd": 0,
+      "score": 0.5677854418754578
+    },
+    {
+      "id": 171,
+      "image_id": 27397677,
+      "category_id": 1,
+      "bbox": [
+        697.196044921875,
+        561.9329833984375,
+        506.3511962890625,
+        891.934326171875
+      ],
+      "area": 451632.0130684078,
+      "iscrowd": 0,
+      "score": 0.3639459013938904
+    },
+    {
+      "id": 172,
+      "image_id": 37410189,
+      "category_id": 1,
+      "bbox": [
+        4.9727630615234375,
+        3.8647220134735107,
+        1077.8375396728516,
+        838.0763790607452
+      ],
+      "area": 903310.1824647657,
+      "iscrowd": 0,
+      "score": 0.43207916617393494
+    },
+    {
+      "id": 173,
+      "image_id": 37410189,
+      "category_id": 1,
+      "bbox": [
+        854.9140625,
+        200.47669982910156,
+        234.392333984375,
+        353.7842254638672
+      ],
+      "area": 82924.31033333018,
+      "iscrowd": 0,
+      "score": 0.33790379762649536
+    },
+    {
+      "id": 174,
+      "image_id": 47705310,
+      "category_id": 1,
+      "bbox": [
+        316.05731201171875,
+        80.81562042236328,
+        475.72528076171875,
+        1192.8837203979492
+      ],
+      "area": 567484.942802398,
+      "iscrowd": 0,
+      "score": 0.7072688937187195
+    },
+    {
+      "id": 175,
+      "image_id": 47705310,
+      "category_id": 1,
+      "bbox": [
+        248.03179931640625,
+        821.4093017578125,
+        127.50332641601562,
+        98.640869140625
+      ],
+      "area": 12577.038935996592,
+      "iscrowd": 0,
+      "score": 0.3117971122264862
+    },
+    {
+      "id": 176,
+      "image_id": 51640430,
+      "category_id": 1,
+      "bbox": [
+        155.53396606445312,
+        101.97572326660156,
+        465.6077575683594,
+        1086.5687103271484
+      ],
+      "area": 505914.82065936783,
+      "iscrowd": 0,
+      "score": 0.7103279232978821
+    },
+    {
+      "id": 177,
+      "image_id": 51640430,
+      "category_id": 1,
+      "bbox": [
+        164.58743286132812,
+        107.40425872802734,
+        456.2052307128906,
+        426.3248062133789
+      ],
+      "area": 194491.6065772029,
+      "iscrowd": 0,
+      "score": 0.2795139253139496
+    },
+    {
+      "id": 178,
+      "image_id": 52087897,
+      "category_id": 1,
+      "bbox": [
+        101.4468765258789,
+        71.28433227539062,
+        1127.668357849121,
+        645.8766174316406
+      ],
+      "area": 728334.6245522832,
+      "iscrowd": 0,
+      "score": 0.5562778115272522
+    },
+    {
+      "id": 179,
+      "image_id": 52087897,
+      "category_id": 1,
+      "bbox": [
+        98.42660522460938,
+        174.98431396484375,
+        498.4615783691406,
+        535.0121459960938
+      ],
+      "area": 266682.998739874,
+      "iscrowd": 0,
+      "score": 0.34578561782836914
+    },
+    {
+      "id": 180,
+      "image_id": 52097749,
+      "category_id": 1,
+      "bbox": [
+        434.4281921386719,
+        422.016357421875,
+        242.45144653320312,
+        582.77099609375
+      ],
+      "area": 141293.67100052536,
+      "iscrowd": 0,
+      "score": 0.5015029311180115
+    },
+    {
+      "id": 181,
+      "image_id": 52097749,
+      "category_id": 1,
+      "bbox": [
+        240.59881591796875,
+        62.62748718261719,
+        443.61822509765625,
+        1194.2068634033203
+      ],
+      "area": 529771.9291424202,
+      "iscrowd": 0,
+      "score": 0.4486333727836609
+    },
+    {
+      "id": 182,
+      "image_id": 83806184,
+      "category_id": 1,
+      "bbox": [
+        453.4095458984375,
+        19.924694061279297,
+        410.485107421875,
+        812.3398933410645
+      ],
+      "area": 333453.4283811813,
+      "iscrowd": 0,
+      "score": 0.7813727259635925
+    },
+    {
+      "id": 183,
+      "image_id": 83806184,
+      "category_id": 1,
+      "bbox": [
+        511.2085266113281,
+        18.274921417236328,
+        195.56222534179688,
+        428.78242111206055
+      ],
+      "area": 83853.64446011803,
+      "iscrowd": 0,
+      "score": 0.4066997766494751
+    },
+    {
+      "id": 184,
+      "image_id": 83806184,
+      "category_id": 1,
+      "bbox": [
+        473.95965576171875,
+        467.75738525390625,
+        152.2674560546875,
+        351.37493896484375
+      ],
+      "area": 53502.96807754785,
+      "iscrowd": 0,
+      "score": 0.28121963143348694
+    },
+    {
+      "id": 185,
+      "image_id": 40337347,
+      "category_id": 1,
+      "bbox": [
+        39.549903869628906,
+        38.46107482910156,
+        1228.992820739746,
+        910.3077850341797
+      ],
+      "area": 1118761.7324705068,
+      "iscrowd": 0,
+      "score": 0.5916540622711182
+    },
+    {
+      "id": 186,
+      "image_id": 40337347,
+      "category_id": 1,
+      "bbox": [
+        99.04888153076172,
+        45.004432678222656,
+        754.4007034301758,
+        519.6208724975586
+      ],
+      "area": 392002.3517291599,
+      "iscrowd": 0,
+      "score": 0.3507096767425537
+    },
+    {
+      "id": 187,
+      "image_id": 53417504,
+      "category_id": 1,
+      "bbox": [
+        135.87059020996094,
+        48.18992614746094,
+        772.0060577392578,
+        658.9669342041016
+      ],
+      "area": 508726.46505543333,
+      "iscrowd": 0,
+      "score": 0.36853277683258057
+    },
+    {
+      "id": 188,
+      "image_id": 53417504,
+      "category_id": 1,
+      "bbox": [
+        513.4625244140625,
+        53.679656982421875,
+        385.9620361328125,
+        645.5814514160156
+      ],
+      "area": 249169.93147810176,
+      "iscrowd": 0,
+      "score": 0.2666129171848297
+    },
+    {
+      "id": 189,
+      "image_id": 66470192,
+      "category_id": 1,
+      "bbox": [
+        46.659488677978516,
+        91.42415618896484,
+        529.4345664978027,
+        715.8229141235352
+      ],
+      "area": 378981.39422818774,
+      "iscrowd": 0,
+      "score": 0.4211996793746948
+    },
+    {
+      "id": 190,
+      "image_id": 66470192,
+      "category_id": 1,
+      "bbox": [
+        754.67236328125,
+        93.72736358642578,
+        517.8441162109375,
+        712.5117111206055
+      ],
+      "area": 368969.99733519275,
+      "iscrowd": 0,
+      "score": 0.3911248445510864
+    },
+    {
+      "id": 191,
+      "image_id": 126565953,
+      "category_id": 1,
+      "bbox": [
+        341.849609375,
+        208.89511108398438,
+        361.37445068359375,
+        344.8725280761719
+      ],
+      "area": 124628.12038938887,
+      "iscrowd": 0,
+      "score": 0.45988309383392334
+    },
+    {
+      "id": 192,
+      "image_id": 126565953,
+      "category_id": 1,
+      "bbox": [
+        674.3861694335938,
+        120.58502197265625,
+        306.9505615234375,
+        466.16644287109375
+      ],
+      "area": 143090.05140266567,
+      "iscrowd": 0,
+      "score": 0.3987785875797272
+    },
+    {
+      "id": 193,
+      "image_id": 126565953,
+      "category_id": 1,
+      "bbox": [
+        289.3377990722656,
+        2.4725139141082764,
+        679.4958190917969,
+        216.30368542671204
+      ],
+      "area": 146977.44990159807,
+      "iscrowd": 0,
+      "score": 0.28907278180122375
+    },
+    {
+      "id": 194,
+      "image_id": 126565954,
+      "category_id": 1,
+      "bbox": [
+        992.1198120117188,
+        17.260765075683594,
+        151.01031494140625,
+        576.9463272094727
+      ],
+      "area": 87124.84657619009,
+      "iscrowd": 0,
+      "score": 0.4319605529308319
+    },
+    {
+      "id": 195,
+      "image_id": 126565954,
+      "category_id": 1,
+      "bbox": [
+        614.5563354492188,
+        17.14746856689453,
+        533.6646118164062,
+        575.1209030151367
+      ],
+      "area": 306921.67345507396,
+      "iscrowd": 0,
+      "score": 0.29754093289375305
+    },
+    {
+      "id": 196,
+      "image_id": 126565954,
+      "category_id": 1,
+      "bbox": [
+        84.16067504882812,
+        2.8126180171966553,
+        216.18658447265625,
+        436.07947182655334
+      ],
+      "area": 94274.5315728225,
+      "iscrowd": 0,
+      "score": 0.2932710647583008
+    },
+    {
+      "id": 197,
+      "image_id": 128019443,
+      "category_id": 1,
+      "bbox": [
+        171.4384765625,
+        371.52423095703125,
+        463.49249267578125,
+        964.6129760742188
+      ],
+      "area": 447090.8727480434,
+      "iscrowd": 0,
+      "score": 0.6805551052093506
+    },
+    {
+      "id": 198,
+      "image_id": 151408207,
+      "category_id": 1,
+      "bbox": [
+        304.121826171875,
+        78.73770141601562,
+        703.38134765625,
+        874.0895690917969
+      ],
+      "area": 614818.2990800589,
+      "iscrowd": 0,
+      "score": 0.603710949420929
+    },
+    {
+      "id": 199,
+      "image_id": 169335657,
+      "category_id": 1,
+      "bbox": [
+        318.03662109375,
+        379.6462097167969,
+        231.33892822265625,
+        343.1064147949219
+      ],
+      "area": 79373.87026497535,
+      "iscrowd": 0,
+      "score": 0.6774541139602661
+    },
+    {
+      "id": 200,
+      "image_id": 169335657,
+      "category_id": 1,
+      "bbox": [
+        691.18359375,
+        410.83642578125,
+        204.548095703125,
+        254.5347900390625
+      ],
+      "area": 52064.606592684984,
+      "iscrowd": 0,
+      "score": 0.3672947585582733
+    },
+    {
+      "id": 201,
+      "image_id": 169335657,
+      "category_id": 1,
+      "bbox": [
+        912.533203125,
+        433.7215270996094,
+        173.76123046875,
+        188.31655883789062
+      ],
+      "area": 32722.116981312633,
+      "iscrowd": 0,
+      "score": 0.3053831458091736
+    },
+    {
+      "id": 202,
+      "image_id": 4259061,
+      "category_id": 1,
+      "bbox": [
+        4.5994873046875,
+        176.3474578857422,
+        793.3009033203125,
+        312.89646911621094
+      ],
+      "area": 248221.0515956264,
+      "iscrowd": 0,
+      "score": 0.37039801478385925
+    },
+    {
+      "id": 203,
+      "image_id": 4259290,
+      "category_id": 1,
+      "bbox": [
+        619.802978515625,
+        4.48682165145874,
+        399.266357421875,
+        670.3504586219788
+      ],
+      "area": 267648.3858100808,
+      "iscrowd": 0,
+      "score": 0.7993974089622498
+    },
+    {
+      "id": 204,
+      "image_id": 4259290,
+      "category_id": 1,
+      "bbox": [
+        169.68190002441406,
+        236.9058837890625,
+        231.25389099121094,
+        335.953857421875
+      ],
+      "area": 77690.6367223151,
+      "iscrowd": 0,
+      "score": 0.3449188470840454
+    },
+    {
+      "id": 205,
+      "image_id": 22044392,
+      "category_id": 1,
+      "bbox": [
+        5.618006706237793,
+        177.6192626953125,
+        762.3804063796997,
+        1209.158935546875
+      ],
+      "area": 921839.0806598717,
+      "iscrowd": 0,
+      "score": 0.5596424341201782
+    },
+    {
+      "id": 206,
+      "image_id": 27877578,
+      "category_id": 1,
+      "bbox": [
+        78.09700012207031,
+        40.91071319580078,
+        972.7867889404297,
+        912.2260055541992
+      ],
+      "area": 887401.406731024,
+      "iscrowd": 0,
+      "score": 0.3807986378669739
+    },
+    {
+      "id": 207,
+      "image_id": 41340342,
+      "category_id": 1,
+      "bbox": [
+        22.684593200683594,
+        15.042887687683105,
+        1244.6852798461914,
+        1406.521077156067
+      ],
+      "area": 1750676.0805295657,
+      "iscrowd": 0,
+      "score": 0.6192280650138855
+    },
+    {
+      "id": 208,
+      "image_id": 41340342,
+      "category_id": 1,
+      "bbox": [
+        314.42816162109375,
+        16.648996353149414,
+        952.0698852539062,
+        776.9382839202881
+      ],
+      "area": 739699.5428213555,
+      "iscrowd": 0,
+      "score": 0.33456864953041077
+    },
+    {
+      "id": 209,
+      "image_id": 46622036,
+      "category_id": 1,
+      "bbox": [
+        606.098388671875,
+        15.393838882446289,
+        641.990234375,
+        487.8892116546631
+      ],
+      "area": 313220.10933921114,
+      "iscrowd": 0,
+      "score": 0.38344815373420715
+    },
+    {
+      "id": 210,
+      "image_id": 79367925,
+      "category_id": 1,
+      "bbox": [
+        28.845579147338867,
+        35.411930084228516,
+        985.6528949737549,
+        1549.812313079834
+      ],
+      "area": 1527576.9930531096,
+      "iscrowd": 0,
+      "score": 0.6037617921829224
+    },
+    {
+      "id": 211,
+      "image_id": 79367925,
+      "category_id": 1,
+      "bbox": [
+        346.7395324707031,
+        427.3003234863281,
+        613.8425598144531,
+        1144.1678161621094
+      ],
+      "area": 702338.9011302618,
+      "iscrowd": 0,
+      "score": 0.39478573203086853
+    },
+    {
+      "id": 212,
+      "image_id": 84893423,
+      "category_id": 1,
+      "bbox": [
+        277.4422912597656,
+        390.2548828125,
+        201.20925903320312,
+        263.1458740234375
+      ],
+      "area": 52947.38632990047,
+      "iscrowd": 0,
+      "score": 0.32105353474617004
+    },
+    {
+      "id": 213,
+      "image_id": 84893423,
+      "category_id": 1,
+      "bbox": [
+        737.9141235351562,
+        199.914306640625,
+        301.66668701171875,
+        208.46246337890625
+      ],
+      "area": 62886.18069381639,
+      "iscrowd": 0,
+      "score": 0.31041935086250305
+    },
+    {
+      "id": 214,
+      "image_id": 84893423,
+      "category_id": 1,
+      "bbox": [
+        601.5817260742188,
+        198.17703247070312,
+        159.49676513671875,
+        314.3097839355469
+      ],
+      "area": 50131.393788540736,
+      "iscrowd": 0,
+      "score": 0.26890796422958374
+    },
+    {
+      "id": 215,
+      "image_id": 25443292,
+      "category_id": 1,
+      "bbox": [
+        1004.87646484375,
+        39.832061767578125,
+        407.4122314453125,
+        927.5867004394531
+      ],
+      "area": 377910.16748503223,
+      "iscrowd": 0,
+      "score": 0.40552642941474915
+    },
+    {
+      "id": 216,
+      "image_id": 25443292,
+      "category_id": 1,
+      "bbox": [
+        134.22325134277344,
+        110.08843994140625,
+        456.1553497314453,
+        529.2592163085938
+      ],
+      "area": 241424.42291383725,
+      "iscrowd": 0,
+      "score": 0.34536421298980713
+    },
+    {
+      "id": 217,
+      "image_id": 32378109,
+      "category_id": 1,
+      "bbox": [
+        585.5128173828125,
+        371.1844482421875,
+        151.069091796875,
+        307.0048828125
+      ],
+      "area": 46378.948823690414,
+      "iscrowd": 0,
+      "score": 0.43354272842407227
+    },
+    {
+      "id": 218,
+      "image_id": 32378109,
+      "category_id": 1,
+      "bbox": [
+        585.298095703125,
+        524.2323608398438,
+        146.0181884765625,
+        154.60498046875
+      ],
+      "area": 22575.1391775012,
+      "iscrowd": 0,
+      "score": 0.3507078289985657
+    },
+    {
+      "id": 219,
+      "image_id": 32378109,
+      "category_id": 1,
+      "bbox": [
+        40.482330322265625,
+        10.640701293945312,
+        854.6407165527344,
+        659.8529510498047
+      ],
+      "area": 563937.1989046414,
+      "iscrowd": 0,
+      "score": 0.29374465346336365
+    },
+    {
+      "id": 220,
+      "image_id": 32378109,
+      "category_id": 1,
+      "bbox": [
+        807.86279296875,
+        62.45517349243164,
+        212.298095703125,
+        242.48781967163086
+      ],
+      "area": 51479.702347490005,
+      "iscrowd": 0,
+      "score": 0.27097028493881226
+    },
+    {
+      "id": 221,
+      "image_id": 49825699,
+      "category_id": 1,
+      "bbox": [
+        109.4130859375,
+        9.2136812210083,
+        452.13629150390625,
+        456.8919401168823
+      ],
+      "area": 206577.42742247198,
+      "iscrowd": 0,
+      "score": 0.5236292481422424
+    },
+    {
+      "id": 222,
+      "image_id": 49825699,
+      "category_id": 1,
+      "bbox": [
+        112.9563217163086,
+        104.9664535522461,
+        249.05960845947266,
+        357.6095657348633
+      ],
+      "area": 89066.0984232871,
+      "iscrowd": 0,
+      "score": 0.3344346880912781
+    },
+    {
+      "id": 223,
+      "image_id": 1005126137767,
+      "category_id": 1,
+      "bbox": [
+        16.427581787109375,
+        248.5744171142578,
+        490.7705078125,
+        749.2172698974609
+      ],
+      "area": 367693.7400094718,
+      "iscrowd": 0,
+      "score": 0.584618091583252
+    },
+    {
+      "id": 224,
+      "image_id": 1005126137767,
+      "category_id": 1,
+      "bbox": [
+        498.0527648925781,
+        426.7586669921875,
+        521.5486755371094,
+        571.6561279296875
+      ],
+      "area": 298146.4963844009,
+      "iscrowd": 0,
+      "score": 0.5105496644973755
+    },
+    {
+      "id": 225,
+      "image_id": 1015982943085,
+      "category_id": 1,
+      "bbox": [
+        10.26169204711914,
+        7.4703369140625,
+        796.7875633239746,
+        988.1219482421875
+      ],
+      "area": 787323.2794068311,
+      "iscrowd": 0,
+      "score": 0.7181015014648438
+    },
+    {
+      "id": 226,
+      "image_id": 1015982943085,
+      "category_id": 1,
+      "bbox": [
+        9.04961109161377,
+        4.38348388671875,
+        588.7840070724487,
+        280.04217529296875
+      ],
+      "area": 164884.35411827924,
+      "iscrowd": 0,
+      "score": 0.29764631390571594
+    },
+    {
+      "id": 227,
+      "image_id": 1015957174076,
+      "category_id": 1,
+      "bbox": [
+        5.0258660316467285,
+        15.41888427734375,
+        876.4029059410095,
+        999.0924072265625
+      ],
+      "area": 875607.4889969579,
+      "iscrowd": 0,
+      "score": 0.7252159118652344
+    },
+    {
+      "id": 228,
+      "image_id": 1015957174076,
+      "category_id": 1,
+      "bbox": [
+        582.0341186523438,
+        180.91114807128906,
+        189.913330078125,
+        259.0173797607422
+      ],
+      "area": 49190.853138472885,
+      "iscrowd": 0,
+      "score": 0.31728294491767883
+    },
+    {
+      "id": 229,
+      "image_id": 1015957174076,
+      "category_id": 1,
+      "bbox": [
+        4.166379928588867,
+        102.46717834472656,
+        774.8725605010986,
+        342.6072235107422
+      ],
+      "area": 265476.936527941,
+      "iscrowd": 0,
+      "score": 0.2938264310359955
+    },
+    {
+      "id": 230,
+      "image_id": 1008379612215,
+      "category_id": 1,
+      "bbox": [
+        7.6082000732421875,
+        6.111477851867676,
+        477.70375061035156,
+        358.7806119918823
+      ],
+      "area": 171390.84399479948,
+      "iscrowd": 0,
+      "score": 0.41514652967453003
+    },
+    {
+      "id": 231,
+      "image_id": 1005445755268,
+      "category_id": 1,
+      "bbox": [
+        32.54823303222656,
+        226.87704467773438,
+        534.6493988037109,
+        739.3142395019531
+      ],
+      "area": 395273.913676742,
+      "iscrowd": 0,
+      "score": 0.6322376132011414
+    },
+    {
+      "id": 232,
+      "image_id": 1005445755268,
+      "category_id": 1,
+      "bbox": [
+        225.95550537109375,
+        227.25228881835938,
+        300.27276611328125,
+        422.3104553222656
+      ],
+      "area": 126808.32857817598,
+      "iscrowd": 0,
+      "score": 0.32177454233169556
+    },
+    {
+      "id": 233,
+      "image_id": 1016422885845,
+      "category_id": 1,
+      "bbox": [
+        414.0080871582031,
+        87.21333312988281,
+        215.63668823242188,
+        345.5841522216797
+      ],
+      "area": 74520.62209069217,
+      "iscrowd": 0,
+      "score": 0.652880072593689
+    },
+    {
+      "id": 234,
+      "image_id": 1008000143255,
+      "category_id": 1,
+      "bbox": [
+        264.8168640136719,
+        149.86676025390625,
+        594.9474182128906,
+        462.27130126953125
+      ],
+      "area": 275027.11720422097,
+      "iscrowd": 0,
+      "score": 0.5718719363212585
+    },
+    {
+      "id": 235,
+      "image_id": 1008000143255,
+      "category_id": 1,
+      "bbox": [
+        265.6855163574219,
+        246.1738739013672,
+        261.6970520019531,
+        367.6404571533203
+      ],
+      "area": 96210.42383367429,
+      "iscrowd": 0,
+      "score": 0.4204374849796295
+    },
+    {
+      "id": 236,
+      "image_id": 1008000143255,
+      "category_id": 1,
+      "bbox": [
+        817.2955932617188,
+        84.59854888916016,
+        170.96630859375,
+        145.59249114990234
+      ],
+      "area": 24891.41077086702,
+      "iscrowd": 0,
+      "score": 0.2774629294872284
+    },
+    {
+      "id": 237,
+      "image_id": 1008681665751,
+      "category_id": 1,
+      "bbox": [
+        126.33169555664062,
+        26.277099609375,
+        618.6416931152344,
+        981.4696044921875
+      ],
+      "area": 607178.0178641863,
+      "iscrowd": 0,
+      "score": 0.4531949758529663
+    },
+    {
+      "id": 238,
+      "image_id": 1008681665751,
+      "category_id": 1,
+      "bbox": [
+        128.98838806152344,
+        23.49114990234375,
+        224.33338928222656,
+        425.12188720703125
+      ],
+      "area": 95369.03381520975,
+      "iscrowd": 0,
+      "score": 0.3944413661956787
+    },
+    {
+      "id": 239,
+      "image_id": 1008681665751,
+      "category_id": 1,
+      "bbox": [
+        421.3310852050781,
+        310.6597900390625,
+        321.0893249511719,
+        279.58673095703125
+      ],
+      "area": 89772.31470829807,
+      "iscrowd": 0,
+      "score": 0.3345493674278259
+    },
+    {
+      "id": 240,
+      "image_id": 1001464611367,
+      "category_id": 1,
+      "bbox": [
+        63.73539733886719,
+        59.6612548828125,
+        486.59461975097656,
+        750.099853515625
+      ],
+      "area": 364994.55299669877,
+      "iscrowd": 0,
+      "score": 0.7149847745895386
+    },
+    {
+      "id": 241,
+      "image_id": 1001464611367,
+      "category_id": 1,
+      "bbox": [
+        300.2489013671875,
+        846.1551513671875,
+        241.3260498046875,
+        172.392333984375
+      ],
+      "area": 41602.7609770596,
+      "iscrowd": 0,
+      "score": 0.30471381545066833
+    },
+    {
+      "id": 242,
+      "image_id": 1001464611367,
+      "category_id": 1,
+      "bbox": [
+        246.98863220214844,
+        314.4335021972656,
+        302.95643615722656,
+        283.9496765136719
+      ],
+      "area": 86024.38204457937,
+      "iscrowd": 0,
+      "score": 0.27876442670822144
+    },
+    {
+      "id": 243,
+      "image_id": 1014964195639,
+      "category_id": 1,
+      "bbox": [
+        250.78099060058594,
+        5.427783966064453,
+        509.82337951660156,
+        321.7036247253418
+      ],
+      "area": 164012.0291602143,
+      "iscrowd": 0,
+      "score": 0.4626728296279907
+    },
+    {
+      "id": 244,
+      "image_id": 1014964195639,
+      "category_id": 1,
+      "bbox": [
+        485.22296142578125,
+        8.122879028320312,
+        273.5567626953125,
+        238.7031707763672
+      ],
+      "area": 65298.86664268933,
+      "iscrowd": 0,
+      "score": 0.3575282692909241
+    },
+    {
+      "id": 245,
+      "image_id": 1003958267636,
+      "category_id": 1,
+      "bbox": [
+        286.84228515625,
+        170.74676513671875,
+        307.23779296875,
+        338.81298828125
+      ],
+      "area": 104096.15474867821,
+      "iscrowd": 0,
+      "score": 0.34490644931793213
+    },
+    {
+      "id": 246,
+      "image_id": 1003958267636,
+      "category_id": 1,
+      "bbox": [
+        301.2318115234375,
+        173.02926635742188,
+        292.37481689453125,
+        139.025634765625
+      ],
+      "area": 40647.59450824559,
+      "iscrowd": 0,
+      "score": 0.2876311242580414
+    },
+    {
+      "id": 247,
+      "image_id": 1003958267636,
+      "category_id": 1,
+      "bbox": [
+        329.7323303222656,
+        98.60497283935547,
+        353.4472351074219,
+        121.80538177490234
+      ],
+      "area": 43051.77540954319,
+      "iscrowd": 0,
+      "score": 0.26681357622146606
+    },
+    {
+      "id": 248,
+      "image_id": 1014964341238,
+      "category_id": 1,
+      "bbox": [
+        83.04103088378906,
+        2.2079544067382812,
+        312.6816864013672,
+        504.43627166748047
+      ],
+      "area": 157727.984107006,
+      "iscrowd": 0,
+      "score": 0.4783846139907837
+    },
+    {
+      "id": 249,
+      "image_id": 1014964341238,
+      "category_id": 1,
+      "bbox": [
+        399.9105224609375,
+        3.5293807983398438,
+        605.6322021484375,
+        742.4194717407227
+      ],
+      "area": 449633.1395882135,
+      "iscrowd": 0,
+      "score": 0.403535932302475
+    },
+    {
+      "id": 250,
+      "image_id": 1005604962354,
+      "category_id": 1,
+      "bbox": [
+        69.8133544921875,
+        18.098655700683594,
+        796.3043823242188,
+        658.2375259399414
+      ],
+      "area": 524157.42651622696,
+      "iscrowd": 0,
+      "score": 0.41425448656082153
+    },
+    {
+      "id": 251,
+      "image_id": 1011073010005,
+      "category_id": 1,
+      "bbox": [
+        43.11265563964844,
+        2.290795087814331,
+        422.62147521972656,
+        396.5275032520294
+      ],
+      "area": 167581.0383895676,
+      "iscrowd": 0,
+      "score": 0.37179628014564514
+    },
+    {
+      "id": 252,
+      "image_id": 1011073010005,
+      "category_id": 1,
+      "bbox": [
+        28.736724853515625,
+        8.779784202575684,
+        986.2550964355469,
+        656.0767831802368
+      ],
+      "area": 647059.0710645479,
+      "iscrowd": 0,
+      "score": 0.3456948697566986
+    },
+    {
+      "id": 253,
+      "image_id": 1010730713916,
+      "category_id": 1,
+      "bbox": [
+        168.11900329589844,
+        2.0648040771484375,
+        396.66542053222656,
+        508.9292755126953
+      ],
+      "area": 201874.64509240468,
+      "iscrowd": 0,
+      "score": 0.3642765283584595
+    },
+    {
+      "id": 254,
+      "image_id": 1010730713916,
+      "category_id": 1,
+      "bbox": [
+        408.9556579589844,
+        653.6939697265625,
+        173.92080688476562,
+        78.566650390625
+      ],
+      "area": 13664.375230170786,
+      "iscrowd": 0,
+      "score": 0.34492602944374084
+    },
+    {
+      "id": 255,
+      "image_id": 1010730713916,
+      "category_id": 1,
+      "bbox": [
+        751.6259765625,
+        65.29379272460938,
+        108.5048828125,
+        266.9434814453125
+      ],
+      "area": 28964.6711717844,
+      "iscrowd": 0,
+      "score": 0.2714309096336365
+    },
+    {
+      "id": 256,
+      "image_id": 1011073172333,
+      "category_id": 1,
+      "bbox": [
+        29.688928604125977,
+        7.128753662109375,
+        587.012487411499,
+        1008.6640930175781
+      ],
+      "area": 592098.4182049122,
+      "iscrowd": 0,
+      "score": 0.4606860280036926
+    },
+    {
+      "id": 257,
+      "image_id": 1011073172333,
+      "category_id": 1,
+      "bbox": [
+        52.099769592285156,
+        707.2174072265625,
+        564.3048324584961,
+        310.189453125
+      ],
+      "area": 175041.40737609565,
+      "iscrowd": 0,
+      "score": 0.33000996708869934
+    },
+    {
+      "id": 258,
+      "image_id": 1045861549854,
+      "category_id": 1,
+      "bbox": [
+        364.64764404296875,
+        57.4844970703125,
+        414.152099609375,
+        518.3416137695312
+      ],
+      "area": 214672.2676575631,
+      "iscrowd": 0,
+      "score": 0.4184974133968353
+    },
+    {
+      "id": 259,
+      "image_id": 1045861549854,
+      "category_id": 1,
+      "bbox": [
+        44.616607666015625,
+        223.4183807373047,
+        134.73451232910156,
+        348.9800567626953
+      ],
+      "area": 47019.657760503935,
+      "iscrowd": 0,
+      "score": 0.28311264514923096
+    },
+    {
+      "id": 260,
+      "image_id": 1048906149771,
+      "category_id": 1,
+      "bbox": [
+        2.9652862548828125,
+        33.94314193725586,
+        500.92417907714844,
+        353.01254653930664
+      ],
+      "area": 176832.52007913584,
+      "iscrowd": 0,
+      "score": 0.3311166763305664
+    },
+    {
+      "id": 261,
+      "image_id": 1048906149771,
+      "category_id": 1,
+      "bbox": [
+        3.334259033203125,
+        54.46529006958008,
+        367.48779296875,
+        172.12983322143555
+      ],
+      "area": 63255.61251462437,
+      "iscrowd": 0,
+      "score": 0.3004140555858612
+    },
+    {
+      "id": 262,
+      "image_id": 1048906149556,
+      "category_id": 1,
+      "bbox": [
+        4.9084930419921875,
+        3.2887754440307617,
+        462.59559631347656,
+        636.5142030715942
+      ],
+      "area": 294448.66733190144,
+      "iscrowd": 0,
+      "score": 0.37765949964523315
+    },
+    {
+      "id": 263,
+      "image_id": 1048906149556,
+      "category_id": 1,
+      "bbox": [
+        84.97785949707031,
+        6.622006416320801,
+        339.9759979248047,
+        382.1553678512573
+      ],
+      "area": 129923.65254755203,
+      "iscrowd": 0,
+      "score": 0.2859131991863251
+    },
+    {
+      "id": 264,
+      "image_id": 1048905628018,
+      "category_id": 1,
+      "bbox": [
+        3.5729827880859375,
+        2.271026134490967,
+        454.6120147705078,
+        551.4490056037903
+      ],
+      "area": 250695.34348073215,
+      "iscrowd": 0,
+      "score": 0.555083155632019
+    },
+    {
+      "id": 265,
+      "image_id": 1048905628018,
+      "category_id": 1,
+      "bbox": [
+        87.04659271240234,
+        3.026338577270508,
+        233.61096954345703,
+        219.70382499694824
+      ],
+      "area": 51325.22356994309,
+      "iscrowd": 0,
+      "score": 0.302878737449646
+    },
+    {
+      "id": 266,
+      "image_id": 1001041345236,
+      "category_id": 1,
+      "bbox": [
+        244.90423583984375,
+        7.916450500488281,
+        740.8446044921875,
+        687.8268356323242
+      ],
+      "area": 509572.8000031421,
+      "iscrowd": 0,
+      "score": 0.7086641788482666
+    },
+    {
+      "id": 267,
+      "image_id": 1001041345236,
+      "category_id": 1,
+      "bbox": [
+        243.24462890625,
+        9.48577880859375,
+        412.34466552734375,
+        407.71636962890625
+      ],
+      "area": 168119.6700646542,
+      "iscrowd": 0,
+      "score": 0.4858681559562683
+    },
+    {
+      "id": 268,
+      "image_id": 1018987449058,
+      "category_id": 1,
+      "bbox": [
+        320.2004089355469,
+        664.53466796875,
+        334.7405700683594,
+        353.8631591796875
+      ],
+      "area": 118452.35562999919,
+      "iscrowd": 0,
+      "score": 0.4365438222885132
+    },
+    {
+      "id": 269,
+      "image_id": 1018987449058,
+      "category_id": 1,
+      "bbox": [
+        332.8757629394531,
+        437.27935791015625,
+        156.58944702148438,
+        161.3826904296875
+      ],
+      "area": 25270.826253224164,
+      "iscrowd": 0,
+      "score": 0.3949216306209564
+    },
+    {
+      "id": 270,
+      "image_id": 1018987449058,
+      "category_id": 1,
+      "bbox": [
+        279.3418884277344,
+        196.43304443359375,
+        239.87527465820312,
+        459.88507080078125
+      ],
+      "area": 110315.05766954459,
+      "iscrowd": 0,
+      "score": 0.34844401478767395
+    },
+    {
+      "id": 271,
+      "image_id": 1018987432478,
+      "category_id": 1,
+      "bbox": [
+        435.743896484375,
+        437.68084716796875,
+        304.28076171875,
+        240.39556884765625
+      ],
+      "area": 73147.74680277705,
+      "iscrowd": 0,
+      "score": 0.37218189239501953
+    },
+    {
+      "id": 272,
+      "image_id": 1018987432478,
+      "category_id": 1,
+      "bbox": [
+        93.6304931640625,
+        1.071466088294983,
+        291.054443359375,
+        341.37146604061127
+      ],
+      "area": 99357.6820272239,
+      "iscrowd": 0,
+      "score": 0.320579469203949
+    },
+    {
+      "id": 273,
+      "image_id": 1018987432478,
+      "category_id": 1,
+      "bbox": [
+        44.73103332519531,
+        2.373004674911499,
+        358.48887634277344,
+        675.5424616336823
+      ],
+      "area": 242174.4579928899,
+      "iscrowd": 0,
+      "score": 0.30041205883026123
+    },
+    {
+      "id": 274,
+      "image_id": 1018987432478,
+      "category_id": 1,
+      "bbox": [
+        725.624267578125,
+        120.69739532470703,
+        287.2706298828125,
+        459.11400604248047
+      ],
+      "area": 131889.96970384475,
+      "iscrowd": 0,
+      "score": 0.28442275524139404
+    },
+    {
+      "id": 275,
+      "image_id": 1013023077404,
+      "category_id": 1,
+      "bbox": [
+        62.74017333984375,
+        93.9978256225586,
+        404.9903564453125,
+        321.68933868408203
+      ],
+      "area": 130281.07993832324,
+      "iscrowd": 0,
+      "score": 0.4104675054550171
+    },
+    {
+      "id": 276,
+      "image_id": 1013023077404,
+      "category_id": 1,
+      "bbox": [
+        50.890869140625,
+        92.48746490478516,
+        545.0665893554688,
+        645.2818222045898
+      ],
+      "area": 351721.56200213777,
+      "iscrowd": 0,
+      "score": 0.3262830674648285
+    },
+    {
+      "id": 277,
+      "image_id": 1013023077404,
+      "category_id": 1,
+      "bbox": [
+        144.357666015625,
+        297.134033203125,
+        310.64532470703125,
+        112.69384765625
+      ],
+      "area": 35007.816897660494,
+      "iscrowd": 0,
+      "score": 0.2832832634449005
+    },
+    {
+      "id": 278,
+      "image_id": 1009690512030,
+      "category_id": 1,
+      "bbox": [
+        446.03533935546875,
+        157.1234130859375,
+        412.0892333984375,
+        721.2176513671875
+      ],
+      "area": 297206.02906532586,
+      "iscrowd": 0,
+      "score": 0.5240833163261414
+    },
+    {
+      "id": 279,
+      "image_id": 1009690512030,
+      "category_id": 1,
+      "bbox": [
+        15.499542236328125,
+        94.14630126953125,
+        496.7553405761719,
+        825.774658203125
+      ],
+      "area": 410207.9715748653,
+      "iscrowd": 0,
+      "score": 0.4812142252922058
+    },
+    {
+      "id": 280,
+      "image_id": 1009690512030,
+      "category_id": 1,
+      "bbox": [
+        51.76536560058594,
+        159.7178192138672,
+        279.91700744628906,
+        323.3129425048828
+      ],
+      "area": 90500.79133462091,
+      "iscrowd": 0,
+      "score": 0.26021355390548706
+    },
+    {
+      "id": 281,
+      "image_id": 1023245445495,
+      "category_id": 1,
+      "bbox": [
+        464.8446044921875,
+        1.7581894397735596,
+        279.011474609375,
+        403.97118067741394
+      ],
+      "area": 112712.59482049552,
+      "iscrowd": 0,
+      "score": 0.3871955871582031
+    },
+    {
+      "id": 282,
+      "image_id": 1023245445495,
+      "category_id": 1,
+      "bbox": [
+        8.988189697265625,
+        3.7433907985687256,
+        979.2217712402344,
+        649.9294607639313
+      ],
+      "area": 636425.0777504672,
+      "iscrowd": 0,
+      "score": 0.3294350802898407
+    },
+    {
+      "id": 283,
+      "image_id": 1023245445495,
+      "category_id": 1,
+      "bbox": [
+        466.89984130859375,
+        1.5641855001449585,
+        272.063232421875,
+        204.95946562290192
+      ],
+      "area": 55761.93473282686,
+      "iscrowd": 0,
+      "score": 0.2736910283565521
+    },
+    {
+      "id": 284,
+      "image_id": 1021606741721,
+      "category_id": 1,
+      "bbox": [
+        77.65583801269531,
+        195.57171630859375,
+        505.73667907714844,
+        427.20001220703125
+      ],
+      "area": 216050.71547530126,
+      "iscrowd": 0,
+      "score": 0.7742310762405396
+    },
+    {
+      "id": 285,
+      "image_id": 1021606741721,
+      "category_id": 1,
+      "bbox": [
+        83.82423400878906,
+        199.6585693359375,
+        364.09364318847656,
+        239.45449829101562
+      ],
+      "area": 87183.86066064471,
+      "iscrowd": 0,
+      "score": 0.3784308135509491
+    },
+    {
+      "id": 286,
+      "image_id": 1004488277991,
+      "category_id": 1,
+      "bbox": [
+        57.69411087036133,
+        178.75210571289062,
+        476.5801200866699,
+        833.8272399902344
+      ],
+      "area": 397385.48616608244,
+      "iscrowd": 0,
+      "score": 0.6736171245574951
+    },
+    {
+      "id": 287,
+      "image_id": 1004488277991,
+      "category_id": 1,
+      "bbox": [
+        57.59848403930664,
+        180.96768188476562,
+        463.2129783630371,
+        301.7454833984375
+      ],
+      "area": 139772.4240725846,
+      "iscrowd": 0,
+      "score": 0.3838341236114502
+    },
+    {
+      "id": 288,
+      "image_id": 1021606564231,
+      "category_id": 1,
+      "bbox": [
+        309.7183532714844,
+        92.39249420166016,
+        170.87808227539062,
+        301.4830551147461
+      ],
+      "area": 51516.84629653371,
+      "iscrowd": 0,
+      "score": 0.6939667463302612
+    },
+    {
+      "id": 289,
+      "image_id": 1006202104644,
+      "category_id": 1,
+      "bbox": [
+        227.16189575195312,
+        244.20782470703125,
+        256.0986022949219,
+        419.7293701171875
+      ],
+      "area": 107492.10502913967,
+      "iscrowd": 0,
+      "score": 0.43461939692497253
+    },
+    {
+      "id": 290,
+      "image_id": 1002241318071,
+      "category_id": 1,
+      "bbox": [
+        360.4228820800781,
+        202.58111572265625,
+        658.8593444824219,
+        350.97747802734375
+      ],
+      "area": 231244.79110118933,
+      "iscrowd": 0,
+      "score": 0.5473220348358154
+    },
+    {
+      "id": 291,
+      "image_id": 1010998914353,
+      "category_id": 1,
+      "bbox": [
+        5.556854248046875,
+        3.10247802734375,
+        594.4278869628906,
+        611.02978515625
+      ],
+      "area": 363213.1440618187,
+      "iscrowd": 0,
+      "score": 0.3437211513519287
+    },
+    {
+      "id": 292,
+      "image_id": 1010998914353,
+      "category_id": 1,
+      "bbox": [
+        5.732421875,
+        6.732452392578125,
+        1011.4681396484375,
+        1007.8476257324219
+      ],
+      "area": 1019405.7630486675,
+      "iscrowd": 0,
+      "score": 0.29681074619293213
+    },
+    {
+      "id": 293,
+      "image_id": 1010998914353,
+      "category_id": 1,
+      "bbox": [
+        522.2012939453125,
+        162.29600524902344,
+        494.635498046875,
+        507.4702911376953
+      ],
+      "area": 251012.82020088658,
+      "iscrowd": 0,
+      "score": 0.260924369096756
+    },
+    {
+      "id": 294,
+      "image_id": 1014926339801,
+      "category_id": 1,
+      "bbox": [
+        252.4026641845703,
+        95.1646728515625,
+        318.0883026123047,
+        585.1463012695312
+      ],
+      "area": 186128.19375069346,
+      "iscrowd": 0,
+      "score": 0.3718050718307495
+    },
+    {
+      "id": 295,
+      "image_id": 1014742758940,
+      "category_id": 1,
+      "bbox": [
+        431.0975341796875,
+        58.3204345703125,
+        445.081787109375,
+        881.8790893554688
+      ],
+      "area": 392508.32110472023,
+      "iscrowd": 0,
+      "score": 0.3377244770526886
+    },
+    {
+      "id": 296,
+      "image_id": 1014742758940,
+      "category_id": 1,
+      "bbox": [
+        396.51263427734375,
+        54.65565490722656,
+        212.83258056640625,
+        457.94468688964844
+      ],
+      "area": 97465.54946739879,
+      "iscrowd": 0,
+      "score": 0.31085431575775146
+    },
+    {
+      "id": 297,
+      "image_id": 1008054861837,
+      "category_id": 1,
+      "bbox": [
+        7.59735107421875,
+        6.910430908203125,
+        1011.5572509765625,
+        1009.0309753417969
+      ],
+      "area": 1020692.5995669477,
+      "iscrowd": 0,
+      "score": 0.38698580861091614
+    },
+    {
+      "id": 298,
+      "image_id": 1007408451314,
+      "category_id": 1,
+      "bbox": [
+        615.5240478515625,
+        243.3899688720703,
+        398.0672607421875,
+        488.17918395996094
+      ],
+      "area": 194328.1505102981,
+      "iscrowd": 0,
+      "score": 0.3958183228969574
+    },
+    {
+      "id": 299,
+      "image_id": 1007408451314,
+      "category_id": 1,
+      "bbox": [
+        217.7432403564453,
+        323.855224609375,
+        145.3923797607422,
+        244.455810546875
+      ],
+      "area": 35542.012041751295,
+      "iscrowd": 0,
+      "score": 0.35600560903549194
+    },
+    {
+      "id": 300,
+      "image_id": 1007408451314,
+      "category_id": 1,
+      "bbox": [
+        3.429534912109375,
+        263.9301452636719,
+        246.3493194580078,
+        539.7162780761719
+      ],
+      "area": 132958.73780447384,
+      "iscrowd": 0,
+      "score": 0.29822278022766113
+    },
+    {
+      "id": 301,
+      "image_id": 1006219463656,
+      "category_id": 1,
+      "bbox": [
+        359.4408874511719,
+        154.3718719482422,
+        241.96151733398438,
+        381.2027130126953
+      ],
+      "area": 92236.38685238315,
+      "iscrowd": 0,
+      "score": 0.44910928606987
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "industrial robotic arm",
+      "supercategory": "machine"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.env
+data/label_cache/
+data/rejected/
+data/collection.lock
+runs/
+*.lock
+tmp/
+outputs/review/flickr/

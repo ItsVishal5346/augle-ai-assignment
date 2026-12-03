@@ -1,0 +1,59 @@
+{
+  "images": 152,
+  "annotations": 301,
+  "coco_validation": {
+    "valid": true,
+    "errors": [],
+    "indexed_images": 152,
+    "indexed_annotations": 301
+  },
+  "split_sizes": {
+    "train": 106,
+    "validation": 23,
+    "test": 23
+  },
+  "epochs": 11,
+  "parameters": 453498,
+  "best_epoch": 4,
+  "cpu_test_replay": {
+    "loss": 1.4842775593633237,
+    "objectness": 0.6602332851161128,
+    "giou": 0.3950063767640487,
+    "smooth_l1": 0.034031551817189094,
+    "unassigned_boxes": 0,
+    "map": 0.041647701899742116,
+    "map50": 0.2223008085982939,
+    "precision": 0.06608695652173913,
+    "recall": 0.7450980392156863,
+    "f1": 0.12140575079872204,
+    "matched_iou": 0.6104920835871446,
+    "tp": 38,
+    "fp": 537,
+    "fn": 13,
+    "score_threshold": 0.25
+  },
+  "recorded_device": "cuda",
+  "recorded_device_replay": {
+    "loss": 1.4843094141586968,
+    "objectness": 0.6602686643600464,
+    "giou": 0.39500485425410065,
+    "smooth_l1": 0.03403107805744461,
+    "unassigned_boxes": 0,
+    "map": 0.041648903071846634,
+    "map50": 0.2223050407736984,
+    "precision": 0.06620209059233449,
+    "recall": 0.7450980392156863,
+    "f1": 0.1216,
+    "matched_iou": 0.6104911738320401,
+    "tp": 38,
+    "fp": 536,
+    "fn": 13,
+    "score_threshold": 0.25
+  },
+  "verified_tools": [
+    "find_small_bounding_boxes",
+    "analyze_class_imbalance"
+  ],
+  "indexed_documents": 521,
+  "checked_image_events": 22
+}

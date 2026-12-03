@@ -1,0 +1,2 @@
+{"event": "browse", "category": "Universal Robots", "continued": false}
+{"event": "backoff", "status": 429, "seconds": 1000, "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&generator=categorymembers&gcmtitle=Category%3AUniversal+Robots&gcmtype=file&gcmlimit=25&prop=imageinfo&iiprop=url%7Cextmetadata%7Cmime%7Csize&iiurlwidth=1280"}

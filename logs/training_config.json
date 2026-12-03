@@ -1,0 +1,81 @@
+{
+  "seed": 37,
+  "collection": {
+    "target": 150,
+    "min_long": 640,
+    "min_short": 480,
+    "max_long": 1600,
+    "hash_distance": 5,
+    "delay": 1.05,
+    "flickr_tag_queries": [
+      "KUKA industrial",
+      "Webb robotic arm",
+      "factory automation",
+      "robotic welder"
+    ],
+    "flickr_queries": [
+      "ABB robot",
+      "KUKA KR",
+      "robotic arm factory",
+      "robot assembly line",
+      "PUMA robot",
+      "robotic arms manufacturing",
+      "UR5 robot",
+      "robot palletizing",
+      "industrial robot",
+      "robot arm",
+      "welding robot",
+      "Kuka robot",
+      "Baxter robot",
+      "Fanuc robot",
+      "robotic manipulator",
+      "robotics arm"
+    ],
+    "categories": [
+      "Sawyer (robot)",
+      "Universal Robots",
+      "Trallfa industrial robot",
+      "Baxter (robot)",
+      "Dobot",
+      "KUKA robots",
+      "ABB robots",
+      "Fanuc robots",
+      "Welding robots",
+      "People with industrial robots",
+      "People with KUKA robots",
+      "KUKA robots in Industriemuseum Chemnitz",
+      "Programmable Universal Machine for Assembly",
+      "Selective Compliant Assembly Robot Arm",
+      "Industrial robots",
+      "Industrial robots by country"
+    ]
+  },
+  "annotation": {
+    "model": "IDEA-Research/grounding-dino-tiny",
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "prompt": "an industrial robotic arm. a robot arm.",
+    "threshold": 0.26,
+    "text_threshold": 0.2,
+    "nms": 0.5,
+    "review_below": 0.34
+  },
+  "training": {
+    "size": 256,
+    "batch_size": 8,
+    "epochs": 24,
+    "patience": 7,
+    "lr": 0.001,
+    "weight_decay": 0.0005,
+    "min_visibility": 0.3,
+    "min_area": 9,
+    "score_threshold": 0.25
+  },
+  "audit": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "top_k": 4
+  },
+  "device": "cuda",
+  "identity": "617bc39ed9b1abd4c4ce3256c47d83908038115a7fc0e17564a1a234acb86270",
+  "parameters": 453498
+}

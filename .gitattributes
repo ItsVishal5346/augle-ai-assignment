@@ -1,0 +1,6 @@
+* text=auto
+*.jpg binary
+*.png binary
+*.pt binary
+*.faiss binary
+events.out.tfevents.* binary
