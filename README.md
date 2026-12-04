@@ -179,13 +179,14 @@ Ollama receives the question, retrieved records and five JSON tool schemas. The 
 The saved audit covers the dataset fingerprints, split membership, epoch history, TensorBoard events, held-out predictions, vector index and live tool results. One candidate crossed the 0.25 cutoff between CPU and CUDA. Both backends recovered the same 38 reference boxes. [Repository audit](outputs/audit_reports/repository_audit.json) · [Test output](logs/tests.txt) · [Requirement traceability and checklist](PROGRESS.md) · [Interview and demonstration guide](INTERVIEW.md)
 
 ```powershell
-python -m pytest -q
+python -m pytest -q --basetemp=tmp/pytest-run
 ruff check .
 ruff format --check .
 python -m pip check
 python verify_run.py
 ```
 
+- **Pytest access denied on Windows.** Run the test command above from the repository root. It uses the ignored `tmp/pytest-run` directory instead of the Windows user Temp folder. Pytest replaces that dedicated directory each run.
 - **Browser unavailable.** Install Chromium or select an installed Chrome/Edge channel. A Commons HTTP 429 includes a retry interval. Let the collector wait. Manifest checks make a later restart safe.
 - **Model download unavailable.** Cache the pinned Hugging Face revision on a connected machine or place its tokenizer, processor/configuration and safetensors under `.cache/<revision>/`. Keep MiniLM's pooling configuration with the model. Both inference paths also support the normal Hugging Face cache.
 - **GPU memory pressure.** Run labeling, training and LLM inference sequentially. Use a smaller training batch or `--device cpu`.
