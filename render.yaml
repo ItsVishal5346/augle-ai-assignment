@@ -2,5 +2,9 @@ services:
   - type: web
     name: augle-ai-assignment
     runtime: static
-    buildCommand: echo "Serving saved assignment results"
-    staticPublishPath: ./demo
+    rootDir: demo
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+    buildCommand: test -s index.html && test -s calibrated.jpg && test -s curves.png && test -s demo-1.json && test -s demo-2.json
+    staticPublishPath: .
