@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: augle-ai-assignment
+    runtime: static
+    buildCommand: echo "Serving saved assignment results"
+    staticPublishPath: ./demo
